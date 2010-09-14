@@ -4,9 +4,9 @@ h2. Overview
 
 bc. /[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?/
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Email@ is:
+Syntax for @@Email@ is:
 
 bc. @Email([label=label-text [, message=message-text] | message=message-text])
 
