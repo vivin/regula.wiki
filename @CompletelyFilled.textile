@@ -20,10 +20,10 @@ h2. Examples
 h3. Basic usage:
 
 bc. <form id = "myForm"
-       name = "myForm"
-       class = "regula-validation"
-       ...
-       data-constraints = '@CompletelyFilled'>
+      name = "myForm"
+      class = "regula-validation"
+      ...
+      data-constraints = '@CompletelyFilled'>
 ...
 ...
 </form>
@@ -31,10 +31,10 @@ bc. <form id = "myForm"
 h3. Usage with optional parameters:
 
 bc. <form id = "myForm"
-       name = "myForm"
-       class = "regula-validation"
-       ...
-       data-constraints = '@CompletelyFilled(label="Awesome form", message="{label} needs to be completely filled!"' />
+      name = "myForm"
+      class = "regula-validation"
+      ...
+      data-constraints = '@CompletelyFilled(label="Awesome form", message="{label} needs to be completely filled!"' />
 ...
 ...
 </form>
