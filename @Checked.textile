@@ -33,8 +33,8 @@ bc. <input id = "myCheckbox"
        class = "regula-validation"
        type = "checkbox"
        data-constraints = '@Checked(label="The fantastic checkbox", 
-                                                        message="{label} needs to be checked", 
-                                                        groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+                                              message="{label} needs to be checked", 
+                                              groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
 h3=. "Next: @Selected":http://wiki.github.com/vivin/regula/selected
 "Previous: Constraints":http://wiki.github.com/vivin/regula/constraints
