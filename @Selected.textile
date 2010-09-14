@@ -6,7 +6,7 @@ h2. Usage
 
 Usage for @@Selected@ is:
 
-bc. @Checked([label=label-text [, message=message-text] | message=message-text])
+bc. @Selected([label=label-text [, message=message-text] | message=message-text])
 
 h2. Parameters
 
