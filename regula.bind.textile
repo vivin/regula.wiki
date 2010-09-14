@@ -46,6 +46,8 @@ G ~r~ = (G ~o~ ∪ G ~n~) - G ~n~
 
 So if the old set of groups was @["First", "Second", "Third"]@ and the new set of groups is @["Second", "Fourth", "Fifth"]@, the groups we need to remove are @["First", "Third"]@.
 
+*Note*: You cannot remove a constraint from the *Default* group. All defines constraint belong to this group by default.
+
 h2. Return Values
 
 %{font-size:12pt}_None_%
@@ -67,6 +69,20 @@ h3. Without jQuery, and assuming that there is code that binds the following fun
 bc. function onDOMReadyHandler() {
    regula.bind();
 }
+
+h3. With parameters
+
+bc. regula.bind({
+   element: document.getElementById("age"),
+   constraints: [
+     {constraintType: regula.Constraint.Min,
+      params: {value: "18", message: "You must be at least {value} years old"}
+     }
+     {constraintType: regula.Constraint.NotEmpty,
+      params: {message: "{label} cannot be empty", label: "age", groups: [regula.Group.SomeGroup, "NewGroup"]
+     }
+   ]
+});
 
 h3=. "Next: regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
 "Previous: API":http://wiki.github.com/vivin/regula/api
