@@ -23,6 +23,7 @@ h3. Basic usage:
 bc. <input id = "age"
        name = "age"
        class = "regula-validation"
+       type = "text"
        data-constraints = '@Min(min=21)' />
 
 h3. Usage with optional parameters:
@@ -30,6 +31,7 @@ h3. Usage with optional parameters:
 bc. <input id = "age"
        name = "age"
        class = "regula-validation"
+       type = "text"
        data-constraints = '@Min(min=21, label="age", message="You need to be {max} or over"' />
 
 h3=. "Next: @Range":http://wiki.github.com/vivin/regula/range
