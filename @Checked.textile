@@ -1,0 +1,32 @@
+h2. Overview
+
+@@Checked@ enforces the constraint that a radio button or a checkbox must be checked. If the element in question is not checked, the constraint will fail.
+
+h2. Details
+
+h3. Usage
+
+Usage for @@Checked@ is:
+
+bc. @Checked([label=label-text [, message=message-text] | message=message-text])
+
+h3. Parameters
+
+ * @label@ – **String** – *optional* – An optional field that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.
+ * @message@ – **String** – *optional* – An optional field that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} need to be {param1}@
+
+h3. Examples
+
+h4. Basic usage:
+
+bc. <input id = "myRadio"
+       class = "regula-validation"
+       type = "radio"
+       data-constraints = '@Checked'>
+
+h4. Usage with optional parameters:
+
+bc. <input id = "myCheckbox"
+       class = "regula-validation"
+       type = "checkbox"
+       data-constraints = '@Checked(label="The fantastic checkbox", message="{label} needs to be checked"'>
