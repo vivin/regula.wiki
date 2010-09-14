@@ -33,7 +33,8 @@ bc. <input id = "name"
        type = "text"
        class = "regula-validation"
        data-constraints = '@IsAlpha(label="name", 
-                                   message="{label} can only contain letters' />
+                                    message="{label} can only contain letters",
+                                    groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
 h3=. "Next: @IsNumeric":http://wiki.github.com/vivin/regula/isnumeric
 "Previous: @Email":http://wiki.github.com/vivin/regula/email
