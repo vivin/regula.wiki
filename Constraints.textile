@@ -1,3 +1,5 @@
+h2. Overview
+
 As mentioned before, validation in Regula centers around constraints. Constraints take the following form (in general):
 
 bc. @constraint-name(
@@ -10,11 +12,11 @@ bc. @constraint-name(
 
 As can be seen, the constraints take named parameters. They also take two optional parameters called @label@ and @message@. The @message@ parameter specifies the error message to display when the constraint fails. If this parameter is not provided, the default message is used. The value of the message parameter is a regular string, which can contain interpolated values. For example, assume you had @message="{label} is lesser than {max}"@. In this case, the value of @label@ is substituted for @{label}@, and the value of the parameter @max@ is substituted for @{max}@. This lets you create customizable error messages.
 
-h3. Default Constraints
+h2. Default Constraints
 
 Regula comes with fourteen default constraints, out of which two are form-specific constraints. Form-specific constraints only apply to forms (as a whole) while the other constraints apply to input elements.
 
-h4. Input-element-specific Constraints
+h3. Input-element-specific Constraints
 
     * @Checked – Enforces the constraint that a checkbox or a radio button must be checked.
     * @Selected – Enforces the constraint that a select box must be selected. 
@@ -31,7 +33,7 @@ h4. Input-element-specific Constraints
     * @IsNumeric – Enforces the constraint that the field can only contain numbers.
     * @IsAlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
 
-h4. Form-specific constraints
+h3. Form-specific constraints
 
     * @CompletelyFilled – Enforces the form-specific constraint that all fields in the form must be filled.
     * @PasswordsMatch – Enforces the constraint that the values of the password fields must match.
