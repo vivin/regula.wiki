@@ -1,21 +1,38 @@
 h2. Overview
 
-@regula.validate@ performs the actual validation. When "regula._bind_":http://wiki.github.com/vivin/regula/regulabind runs, it builds a list of elements and all constraints bound to an element. With @regula.validate@ it is possible to validate all elements and constraints, a specific element, or a specific element with a specific constraint (assuming that constraint has been bound to the element).
+@regula.validate@ performs the actual validation. When "regula._bind_":http://wiki.github.com/vivin/regula/regulabind runs, it builds a list of validation groups, elements, and all constraints bound to an element. With @regula.validate@ it is possible to validate any combination of groups, elements, and constraints (assuming that an element has been bound to a constraint, and that constraint is in a specific group).
 
 h2. Syntax
 
 Syntax for @regula.validate@ is:
 
-bc. regula.validate([elementId[, constraintType]]);
+bc. regula.validate([options]);
 
 h2. Parameters
 
-@validate@ has two optional parameters:
+@validate@ expects parameters in the form of an object literal. The attributes of the object literal are treated as parameters.
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
-|=.@elementId@|=.*String*|=._no_|The id of the element that you want to validate.|
-{background:#efefef}.|=.@constraintType@|=."*Constraint*":http://wiki.github.com/vivin/regula/regulaconstrainttype|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
+|=.@groups@|=.*Array*|=._no_|An array of "*Group*":http://wiki.github.com/vivin/regula/regulagroup values.|
+{background:#efefef}.|=.@elementId@|=.*String*|=._no_|ID of the element against which you want to run validation.|
+|=.@constraintType@|=."*Constraint*":http://wiki.github.com/vivin/regula/regulaconstrainttype|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
+{background:#efefef}.|=.@independent@|=.*boolean*|=._no_|A flag that specifies the behavior of validation. Defaults to @true@. This flag comes into play when an array of groups is provided. Validation runs through the groups provided in order. If @independent@ is @false@, validation will stop once it encounters a constraint violatin in any group and _will not proceed to the next validation group_. The opposite takes place if @independent@ is @true@ (i.e., validation proceeds for all the groups provided regardless of constraint violations)|
+
+h3. Validation Behavior
+
+The following table describes the different kinds of validation behavior based on the combination of parameters sent (excluding @independent@):
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.groups|_.elementId|_.constraintType|_.behavior|
+|=._not provided_|=._not provided_|=._not provided_|All bound constraints are validated. *Note*: A constraint is validated only _once_. That is, if a constraint belongs to multiple groups, it will only be validated the first time it is encountered and not for every group that it is in. Since every constraint automatically belongs to the *Default* group regardless of what other groups it may belong to, a call to @validate@ without any parameters will result in all constraints in the *Default* group being validated, and other groups will not be considered.|
+{background:#efefef}.|=._not provided_|=._not provided_|=._provided_|Validates any element that is bound to the constraint specified by @constraintType@. Groups don't end up being considered in this case either. Since every element belongs to the *Default* group, this combination of parameters results in any constraint of @constraintType@ in the *Default* group being validated.|
+|=._not provided_|=._provided_|=._not provided_|Validates all constraints bound to this particular element. Groups are not considered in this combination of constraints either, for reasons highlighted above.|
+{background:#efefef}.|=._not provided_|=._provided_|=._provided_|Validates the constraint specified by @constraintType@ to the element identified by @elementId@.|
+|=._provided_|=._not provided_|=._not provided_|For each group in the array of groups specified, validates all elements and their constraints in the specified group-order. If an element-constraint combination exists in more than one group, it is only validated the first time it is encountered.|
+{background:#efefef}.|=._provided_|=._not provided_|=._provided_|For each group in the array of groups specified, validates elements that are bound to the constraint specified in the specified group-order. If an element-constraint combination exists in more than one group, it is only validated the first time it is encountered.|
+|=._provided_|=._provided_|=._not provided_|For each group in the array of groups specified validates the specified element.|
+{background:#efefef}.|=._provided_|=._provided_|=._provided_|For each group in the arrays of group specified, validates the specified element-constraint combination.|
 
 h2. Return Values
 
@@ -23,16 +40,16 @@ h2. Return Values
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Description|
-|=.@constraintName@|=.*String*|The name of the constraint that failed.|
-{background:#efefef}.|=.@custom@|=.*boolean*|A flag that denotes whether the constraint that failed was a custom constraint or not.|
-|=.@constraintParameters@|=.*Array*|The parameters that this constraint accepts.|
-{background:#efefef}.|=.@receivedParameters@|=.*Map*|A map where the key is the parameter name. The value of each key is the value assigned to the parameter name in markup.|
-|=.@failingElements@|=.*Array*|Array of elements that failed the constraint. This array will only contain one element if the constraint that failed was not a form-specific constraint. Otherwise, the array can contain more than one element.|
-{background:#efefef}.|=.@message@|=.*String*|The error message from the constraint. This is what you probably want to display to the user.|
+|=.@group@|=.*String*|The validation group that this constraint was a part of when it failed validation.|
+{background:#efefef}.|=.@constraintName@|=.*String*|The name of the constraint that failed.|
+|=.@custom@|=.*boolean*|A flag that denotes whether the constraint that failed was a custom constraint or not.|
+{background:#efefef}.|=.@constraintParameters@|=.*Map*|A map where the key is the parameter name. The value of each key is the value assigned to the parameter name in markup or programmatic binding.|
+{background:#efefef}.|=.@failingElements@|=.*Array*|Array of elements that failed the constraint. This array will only contain one element if the constraint that failed was not a form-specific constraint. Otherwise, the array can contain more than one element.|
+|=.@message@|=.*String*|The error message from the constraint. This is what you probably want to display to the user.|
 
 h2. Exceptions
 
-@validate@ will throw an exception if you either try to validate an element that has no constraints attached to it, or if you try to validate an element with a constraint that has not been bound to the element.
+@validate@ will throw an exception if you specify a combination that it cannot find. For example, if you specify an array groups and an element, @validate@ will throw an exception if the specified element cannot be found in any of the groups. 
 
 h2. Examples
 
@@ -52,7 +69,7 @@ if(messages != "") {
 
 h3. Validating a single element
 
-bc.. var validationResults = regula.validate("someElementId");
+bc.. var validationResults = regula.validate({elementId: "someElementId");
 var messages = "";
 
 for(var index in validationResults) {
@@ -66,10 +83,24 @@ if(messages != "") {
 
 h3. Validating a single element against a single constraint
 
-bc.. var validationResults = regula.validate("someElementId", regula.ConstraintType.NotEmpty);
+bc.. var validationResults = regula.validate({elementId: "someElementId", constraintType: regula.ConstraintType.NotEmpty});
 var message = validationResults[0].message;
 
 if(message != "") {
+   alert(messages);
+}
+
+h3. Validating a series of validation groups
+
+bc.. var validationResults = regula.validate({groups: [regula.Group.FirstGroup, regula.Group.SecondGroup]});
+var messages = "";
+
+for(var index in validationResults) {
+      var validationResult = validationResults[index];
+      messages += validationResult.message + "\n";
+}
+
+if(messages != "") {
    alert(messages);
 }
 
