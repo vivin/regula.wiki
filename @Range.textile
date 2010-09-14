@@ -2,9 +2,9 @@ h2. Overview
 
 @@Range@ (or its alias @@Between@) enforces the constraint that the value of the input element must be greater than or equal to one specified value and lesser than equal to another specified value. Meaning, the value of the input element must lie between a certain range of values (both values inclusive).
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Range@ is:
+Syntax for @@Range@ is:
 
 bc. @Range(min=min-value, 
        max=max-value[, label=label-text [, message=message-text] | message=message-text])
