@@ -7,9 +7,8 @@ h2. Syntax
 Syntax for @@Pattern@ is:
 
 bc. @Pattern(pattern=regular-expression, 
-         [flags=regular-expression-flags 
-          [, label=label-text [, message=message-text] | message=message-text]
-         ])
+         [flags=regular-expression-flags] , 
+         [label=label-text] , [message=message-text] , [groups=array-of-group-names])
 
 h2. Parameters
 
