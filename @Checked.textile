@@ -37,4 +37,4 @@ bc. <input id = "myCheckbox"
                                     groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
 h3=. "Next: @Selected":http://wiki.github.com/vivin/regula/selected
-"Previous: Constraints":http://wiki.github.com/vivin/regula/constraints
+"Previous: @Checked":http://wiki.github.com/vivin/regula/checked
