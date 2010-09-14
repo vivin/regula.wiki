@@ -4,7 +4,7 @@ h2. Overview
 
 h2. Syntax
 
-Syntax for @@regula.bind@ is:
+Syntax for @regula.bind@ is:
 
 bc. regula.bind();
 
