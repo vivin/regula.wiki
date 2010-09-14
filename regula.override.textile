@@ -36,28 +36,28 @@ h2. Examples
 
 h3. Overriding @defaultMessage@ property for the @MustBe42@ constraint described in "regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
 
-bc. regula.override({
+bc.     regula.override({
         name: "MustBe42",
         defaultMessage: "That is not the answer to life, the universe, and everything"
-});
+    });
 
 h3. A contrived example where we are overriding the @validator@ property for the @DivisibleBy@ constraint described in "regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
 
-bc. regula.override({
+bc.     regula.override({
         name: "DivisibleBy",
         validator: function(params) {
            var divisor = params["divisor"];
            var inputElement = this;
            return (inputElement.value % divisor) == 0;
         }
-});
+    });
 
 h3. Overriding the @defaultMessage@ property for  "@PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
 
-bc. regula.override({
+bc.     regula.override({
         name: "PasswordsMatch",
         defaultMessage: "Your passwords do not match."
-});
+    });
 
 h3=. "Next: regula._validate_":http://wiki.github.com/vivin/regula/regulavalidate
 "Previous: regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
