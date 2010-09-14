@@ -35,7 +35,8 @@ bc. <input id = "age"
        name = "age"
        type = "text"
        class = "regula-validation"
-       data-constraints = '@Max(max=17, label="age", 
+       data-constraints = '@Max(max=17, 
+                                label="age", 
                                 message="Your {label} needs to be lesser than or equal to {max}", 
                                 groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
