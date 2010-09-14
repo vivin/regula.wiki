@@ -75,5 +75,5 @@ if(message != "") {
 
 p. *Note*: It is also possible to validate against a custom constraint. Whenever you add a custom constraint, "regula.ConstraintType":http://wiki.github.com/vivin/regula/regulaconstrainttype is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.Constraint.MyCustomConstraint@.
 
-h3=. "Next: regula.ConstraintType":http://wiki.github.com/vivin/regula/regulaconstraint
+h3=. "Next: regula.Constraint":http://wiki.github.com/vivin/regula/regulaconstraint
 "Previous: regula._override_":http://wiki.github.com/vivin/regula/regulaoverride
