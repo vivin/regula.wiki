@@ -6,7 +6,9 @@ h2. Syntax
 
 Syntax for @@Max@ is:
 
-bc. @Max(max=max-value, [label=label-text] , [message=message-text] , [groups=array-of-group-names])
+bc. @Max(max=max-value, [label=label-text] , 
+            [message=message-text] , 
+            [groups=array-of-group-names])
 
 h2. Parameters
 
