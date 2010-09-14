@@ -1,6 +1,6 @@
 h2. Overview
 
-@@NotBlank@ (and its alias @@NotEmpty@) enforces the constraint that an input element cannot have an empty value. An empty value is defined as an empty string, or a string that only consists of spaces or tabs.
+@@NotBlank@ (or its alias @@NotEmpty@) enforces the constraint that an input element cannot have an empty value. An empty value is defined as an empty string, or a string that only consists of spaces or tabs.
 
 h2. Syntax
 
