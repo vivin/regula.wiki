@@ -2,9 +2,9 @@ h2. Overview
 
 @@Max@ enforces the constraint that the value of the input element must be lesser than or equal to a specified value
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Max@ is:
+Syntax for @@Max@ is:
 
 bc. @Max(max=max-value[, label=label-text [, message=message-text] | message=message-text])
 
