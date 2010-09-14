@@ -42,5 +42,5 @@ bc. <input id = "age"
                                     message="This game is only suitable for children between the ages of {min} and {max}, 
                                     groups=[FirstGroup, SecondGroup, ThirdGroup]"' />
 
-h3=. "Next: @NotEmpty":http://wiki.github.com/vivin/regula/notempty
+h3=. "Next: @NotBlank":http://wiki.github.com/vivin/regula/notblank
 "Previous: @Min":http://wiki.github.com/vivin/regula/min
