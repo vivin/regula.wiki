@@ -21,16 +21,16 @@ h3. Basic usage:
 
 bc. <input id = "score"
        name = "score"
-       class = "regula-validation"
        type = "text"
+       class = "regula-validation"
        data-constraints = '@IsNumeric' />
 
 h3. Usage with optional parameters:
 
 bc. <input id = "score"
        name = "score"
-       class = "regula-validation"
        type = "text"
+       class = "regula-validation"
        data-constraints = '@IsNumeric(label="Score", message="{label} needs to be a number!' />
 
 h3=. "Next: @IsAlphaNumeric":http://wiki.github.com/vivin/regula/isalphanumeric
