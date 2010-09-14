@@ -21,16 +21,16 @@ h3. Basic usage:
 
 bc. <input id = "trackingNumber"
        name = "trackingNumber"
-       class = "regula-validation"
        type = "text"
+       class = "regula-validation"
        data-constraints = '@IsAlphaNumeric' />
 
 h3. Usage with optional parameters:
 
 bc. <input id = "trackingNumber"
        name = "trackingNumber"
-       class = "regula-validation"
        type = "text"
+       class = "regula-validation"
        data-constraints = '@IsAlphaNumeric(label="Tracking Number", message="{label} can only contain letters and/or numbers!' />
 
 h3=. "Next: @CompletelyFilled":http://wiki.github.com/vivin/regula/completelyfilled
