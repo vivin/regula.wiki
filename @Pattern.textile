@@ -2,9 +2,9 @@ h2. Overview
 
 @@Pattern@ (or its alias @@Matches@) enforces the constraint that the value of the input element must match the specified regular expression.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Pattern@ is:
+Syntax for @@Pattern@ is:
 
 bc. @Pattern(pattern=regular-expression, 
          [flags=regular-expression-flags 
