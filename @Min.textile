@@ -1,0 +1,36 @@
+h2. Overview
+
+@@Min@ enforces the constraint that the value of the input element must be greater than or equal to the specified value.
+
+h2. Usage
+
+Usage for @@Min@ is:
+
+bc. @Min(min=min-value[, label=label-text [, message=message-text] | message=message-text])
+
+h2. Parameters
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@min@|=.*Numeric*|=._yes_|A required field that specifies the minimum acceptable value of the field.|
+|=.@label@|=.*String*|=._no_|An optional field that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.|
+{background:#efefef}.|=.@message@|=.*String*|=._no_|An optional field that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be greater than or equal to {min}@.|
+
+h2. Examples
+
+h3. Basic usage:
+
+bc. <input id = "age"
+       name = "age"
+       class = "regula-validation"
+       data-constraints = '@Min(min=21)' />
+
+h3. Usage with optional parameters:
+
+bc. <input id = "age"
+       name = "age"
+       class = "regula-validation"
+       data-constraints = '@Min(min=21, label="age", message="You need to be {max} or over"' />
+
+h3=. "Next: @Range":http://wiki.github.com/vivin/regula/range
+"Previous: @Max":http://wiki.github.com/vivin/regula/max
