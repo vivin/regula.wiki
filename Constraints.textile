@@ -1,5 +1,3 @@
-h2. Constraints
-
 As mentioned before, validation in Regula centers around constraints. Constraints take the following form (in general):
 
 bc. @constraint-name(
