@@ -1,0 +1,17 @@
+h2. Overview
+
+The Regula API is very simple, yet powerful. It lets you bind constraints to their elements, define custom constraints, override (certain attributes of) already-defined constraints, and validates forms and input elements against their constraints. The Regula API can be divided into two parts. One part deals with constraints (binding, defining, and overriding) while the second part deals with validation.
+
+h3. Constraints API
+
+    * "*regula._bind_*":http://wiki.github.com/vivin/regula/bind – Binds constraints defined in HTML to the actual elements.
+    * "*regula._custom_*":http://wiki.github.com/vivin/regula/custom – Defines a custom constraint. 
+    * "*regula._override_*":http://wiki.github.com/vivin/regula/override – Overrides an already-defined constraint.
+
+h3. Validation API
+
+    * "*regula._validate_*":http://wiki.github.com/vivin/regula/validate – Performs validation.
+
+h3. Enums
+
+    * "*regula.ConstraintType*":http://wiki.github.com/vivin/regula/constrainttype – An enum (kind of) for constraint types.
