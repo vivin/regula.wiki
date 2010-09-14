@@ -1,0 +1,63 @@
+h2. Overview
+
+@regula.override@ lets you override previously-defined constraints. You can override any attribute of a custom constraint, but you can only override the @defaultMessage@ attribute of a built-in constraint.
+
+h2. Syntax
+
+Syntax for @regula.override@ is:
+
+bc. regula.override(options);
+
+h2. Parameters
+
+@override@ expects options in the form of an object literal. The attributes of the object literal are treated as parameters:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@name@|=.*String*|=._yes_|The name of the constraint that you want to override.|
+{background:#efefef}.|=.@formSpecific@|=.*boolean*|=._no_|A flag that specifies whether this constraint applies to a form or not. *This parameter is ignored if you're trying to override a built-in constraint.*|
+|=.@params@|=.*Array*|=._no_|An array that specifies the names of the parameters that this constraint accepts. For example, assuming that "@Range":http://wiki.github.com/vivin/regula/range was a custom constraint, the @params@ parameter would be set to @["max", "min"]@. *This parameter is ignored if you're trying to override a built-in constraint.*|
+{background:#efefef}.|=.@defaultMessage@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be {param1}@.|
+|=.@validator@|=.*Function*|=._no_|A function that serves as the validator for this constraint. It has to be of the form:
+<pre>function(params) {
+  ...code...  
+}</pre>
+The @params@ argument to the validator is an associative array that will contain the values assigned to the constraint in markup. For example, assuming "@Range":http://wiki.github.com/vivin/regula/range was a custom constraint, and it was used as @@Range(min=5, max=10)@ in your markup, @params["min"]@ would contain 5 and @params["max"]@ would contain 10. You can also assume that @this@ in the context of the validator will refer to the element to which the constraint is bound. Another important thing is the return value of the validator. If the validator is for a form-specific constraint, then the validator must return an array of elements that failed the constraint. If no elements failed the constraint, then an empty array can be returned. If the validator is for an input element, then a boolean return value will suffice. *This parameter is ignored if you're trying to override a built-in constraint.*|
+
+h2. Return Values
+
+%{font-size:12pt}_None_%
+
+h2. Exceptions
+
+@override@ will throw an exception if it encountered any errors while trying to override a constraint. This includes parameters of improper type or if you're trying to override a constraint that does not exist.
+
+h2. Examples
+
+h3. Overriding @defaultMessage@ property for the @MustBe42@ constraint described in "regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
+
+bc. regula.override({
+        name: "MustBe42",
+        defaultMessage: "That is not the answer to life, the universe, and everything"
+});
+
+h3. A contrived example where we are overriding the @validator@ property for the @DivisibleBy@ constraint described in "regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
+
+bc. regula.override({
+        name: "DivisibleBy",
+        validator: function(params) {
+           var divisor = params["divisor"];
+           var inputElement = this;
+           return (inputElement.value % divisor) == 0;
+        }
+});
+
+h3. Overriding the @defaultMessage@ property for  "@PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
+
+bc. regula.override({
+        name: "PasswordsMatch",
+        defaultMessage: "Your passwords do not match."
+});
+
+h3=. "Next: regula._validate_":http://wiki.github.com/vivin/regula/regulavalidate
+"Previous: regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
