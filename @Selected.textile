@@ -41,5 +41,5 @@ bc. <select id = "mySelect"
    <option value = "3">Banana</option>
 </select>
 
-h3=. "Next: @Max":http://wiki.github.com/vivin/regula/selected
+h3=. "Next: @Max":http://wiki.github.com/vivin/regula/max
 "Previous: @Checked":http://wiki.github.com/vivin/regula/checked
