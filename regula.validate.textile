@@ -15,7 +15,7 @@ h2. Parameters
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
 |=.@elementId@|=.*String*|=._no_|The id of the element that you want to validate.|
-{background:#efefef}.|=.@constraintType@|=."*ConstraintType*":http://wiki.github.com/vivin/regula/regulaconstrainttype|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
+{background:#efefef}.|=.@constraintType@|=."*Constraint*":http://wiki.github.com/vivin/regula/regulaconstrainttype|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
 
 h2. Return Values
 
