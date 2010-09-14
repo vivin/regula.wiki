@@ -7,6 +7,7 @@ Regula is an annotation-based form-validation framework that aims to make form-v
 Before talking about the constraints themselves, it will be helpful to see them in action. Using Regula is very simple. You can create your form as your normally would, but this time you add constraints on fields that require them:
 
 bc. <input id = "myInput"
+       name = "myInput"
        class = "regula-validation"
        type = "text"
        data-constraints = '@NotEmpty @IsNumeric @Between(min=1, max=5)' />
