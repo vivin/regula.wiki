@@ -2,9 +2,9 @@ h2. Overview
 
 @@IsNumeric@ enforces the constraint that the value of an input field can only contain numbers (negative numbers included).
 
-h2. Usage
+h2. Syntax
 
-Usage for @@IsNumeric@ is:
+Syntax for @@IsNumeric@ is:
 
 bc. @IsNumeric([label=label-text [, message=message-text] | message=message-text])
 
