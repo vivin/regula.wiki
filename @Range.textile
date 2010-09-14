@@ -7,7 +7,9 @@ h2. Syntax
 Syntax for @@Range@ is:
 
 bc. @Range(min=min-value, 
-       max=max-value[, label=label-text [, message=message-text] | message=message-text])
+       max=max-value , [label=label-text] , 
+              [message=message-text] , 
+              [groups=array-of-group-names])
 
 h2. Parameters
 
