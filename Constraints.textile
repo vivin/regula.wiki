@@ -18,22 +18,22 @@ Regula comes with fourteen default constraints, out of which two are form-specif
 
 h3. Input-element-specific Constraints
 
-    * @Checked – Enforces the constraint that a checkbox or a radio button must be checked.
-    * @Selected – Enforces the constraint that a select box must be selected. 
-    * @Max – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
-    * @Min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
-    * @Range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
-    * @Between – See Range
-    * @NotEmpty – Enforces the constraint that a field cannot be empty.
-    * @Empty – Enforces the constraint that a field must be empty.
-    * @Pattern – Enforces the constraint that a field must match the specified pattern.
-    * @Matches – See Matches
-    * @Email – Enforces the constraint that the field must contain a valid email.
-    * @IsAlpha – Enforces the constraint that the field can only contain letters.
-    * @IsNumeric – Enforces the constraint that the field can only contain numbers.
-    * @IsAlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
+    * *@Checked* – Enforces the constraint that a checkbox or a radio button must be checked.
+    * *@Selected* – Enforces the constraint that a select box must be selected. 
+    * *@Max* – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
+    * *@Min* – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
+    * *@Range* – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
+    * *@Between* – See Range
+    * *@NotEmpty* – Enforces the constraint that a field cannot be empty.
+    * *@Empty* – Enforces the constraint that a field must be empty.
+    * *@Pattern* – Enforces the constraint that a field must match the specified pattern.
+    * *@Matches* – See Matches
+    * *@Email* – Enforces the constraint that the field must contain a valid email.
+    * *@IsAlpha* – Enforces the constraint that the field can only contain letters.
+    * *@IsNumeric* – Enforces the constraint that the field can only contain numbers.
+    * *@IsAlphaNumeric* – Enforces the constraint that the field can only contain letters and numbers.
 
 h3. Form-specific constraints
 
-    * @CompletelyFilled – Enforces the form-specific constraint that all fields in the form must be filled.
-    * @PasswordsMatch – Enforces the constraint that the values of the password fields must match.
+    * *@CompletelyFilled* – Enforces the form-specific constraint that all fields in the form must be filled.
+    * *@PasswordsMatch* – Enforces the constraint that the values of the password fields must match.
