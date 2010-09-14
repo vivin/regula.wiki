@@ -34,9 +34,9 @@ bc. <input id = "age"
        type = "text"
        class = "regula-validation"
        data-constraints = '@Min(value=21, 
-                                    label="age", 
-                                    message="You need to be {value} or over"
-                                    groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+                                label="age", 
+                                message="You need to be {value} or over"
+                                groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
 h3=. "Next: @Range":http://wiki.github.com/vivin/regula/range
 "Previous: @Max":http://wiki.github.com/vivin/regula/max
