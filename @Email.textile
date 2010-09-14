@@ -8,7 +8,7 @@ h2. Syntax
 
 Syntax for @@Email@ is:
 
-bc. @Email([label=label-text [, message=message-text] | message=message-text])
+bc. @Email([label=label-text] , [message=message-text] , [groups=array-of-group-names])
 
 h2. Parameters
 
@@ -16,6 +16,7 @@ table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
 |=.@label@|=.*String*|=._no_|An optional parameter that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.|
 {background:#efefef}.|=.@message@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be {param1}@.|
+|=.@groups@|=.*Array*|=._no_|An array of group names that specifies the validation groups that this constraint belongs to.|
 
 h2. Examples
 
@@ -33,7 +34,9 @@ bc. <input id = "email"
        name = "email"
        type = "text"
        class = "regula-validation"
-       data-constraints = '@NotEmpty(label="email", message="That is not a valid {label}' />
+       data-constraints = '@NotEmpty(label="email", 
+                                 message="That is not a valid {label}'
+                                 groups=[FirstGroup, SecondGroup, ThirdGroup] />
 
 h3=. "Next: @IsAlpha":http://wiki.github.com/vivin/regula/isalpha
 "Previous: @Pattern":http://wiki.github.com/vivin/regula/pattern
