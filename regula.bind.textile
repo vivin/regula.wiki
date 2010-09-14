@@ -1,0 +1,38 @@
+h2. Overview
+
+@@regula.bind@ inspects the DOM for form or input elements that have the @regula-validate@ class. It then checks the @data-constraints@ attribute to see whether any constraints have been defined for this element. If constraints have been defined, @bind@ binds the defined constraints to the element. It is essential that @bind@ be called before any validation is performed. The ideal location for the call to @bind@ would be on page load.
+
+h2. Syntax
+
+Syntax for @@regula.bind@ is:
+
+bc. regula.bind()
+
+h2. Parameters
+
+%{font-size:12pt}_None_%
+
+h2. Return Values
+
+%{font-size:12pt}_None_%
+
+h2. Exceptions
+
+@bind@ will throw an exception if it encountered any errors during binding. This includes invalid constraint definitions, malformed constraint definitions, and constraints attached to invalid elements.
+
+h2. Examples
+
+h3. With jQuery:
+
+bc. jQuery(document).ready(function() {
+   regula.bind();
+});
+
+h3. Without jQuery, and assuming that there is code that binds the following function to the appropriate event:
+
+bc. function onDOMReadyHandler() {
+   regula.bind();
+}
+
+h3=. "Next: regula._custom_":http://wiki.github.com/vivin/regula/custom
+"Previous: @PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
