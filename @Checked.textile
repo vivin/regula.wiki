@@ -20,14 +20,14 @@ h3. Basic usage:
 bc. <input id = "myRadio"
        class = "regula-validation"
        type = "radio"
-       data-constraints = '@Checked'>
+       data-constraints = '@Checked' />
 
 h3. Usage with optional parameters:
 
 bc. <input id = "myCheckbox"
        class = "regula-validation"
        type = "checkbox"
-       data-constraints = '@Checked(label="The fantastic checkbox", message="{label} needs to be checked"'>
+       data-constraints = '@Checked(label="The fantastic checkbox", message="{label} needs to be checked"' />
 
 h3=. "Next: @Selected":http://wiki.github.com/vivin/regula/selected
 "Previous: @Checked":http://wiki.github.com/vivin/regula/checked
