@@ -16,7 +16,7 @@ h2. Default Constraints
 
 Regula comes with fourteen default constraints, out of which two are form-specific constraints. Form-specific constraints only apply to forms (as a whole) while the other constraints apply to input elements.
 
-h3. Input-element-specific Constraints
+h3. Input-element-specific constraints
 
     * "*@Checked*":http://wiki.github.com/vivin/regula/checked – Enforces the constraint that a checkbox or a radio button must be checked.
     * "*@Selected*":http://wiki.github.com/vivin/regula/selected – Enforces the constraint that a select box must be selected. 
