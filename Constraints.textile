@@ -18,7 +18,7 @@ Regula comes with fourteen default constraints, out of which two are form-specif
 
 h3. Input-element-specific Constraints
 
-    * *@Checked* – Enforces the constraint that a checkbox or a radio button must be checked.
+    * "*@Checked*":http://wiki.github.com/vivin/regula/checked – Enforces the constraint that a checkbox or a radio button must be checked.
     * *@Selected* – Enforces the constraint that a select box must be selected. 
     * *@Max* – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
     * *@Min* – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
