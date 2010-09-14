@@ -23,5 +23,5 @@ h2. Available types:
 
 *Note*: Whenever you add a custom constraint, @Constraint@ is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.Constraint.MyCustomConstraint@.
 
-h3=."Next: regula.Constraint":http://wiki.github.com/vivin/regula/regulagroup
+h3=. "Next: regula.Constraint":http://wiki.github.com/vivin/regula/regulagroup
 "Previous: regula.validate":http://wiki.github.com/vivin/regula/regulavalidate
