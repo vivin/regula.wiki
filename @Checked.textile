@@ -32,4 +32,4 @@ bc. <input id = "myCheckbox"
        data-constraints = '@Checked(label="The fantastic checkbox", message="{label} needs to be checked"' />
 
 h3=. "Next: @Selected":http://wiki.github.com/vivin/regula/selected
-"Previous: @Checked":http://wiki.github.com/vivin/regula/checked
+"Previous: Constraints":http://wiki.github.com/vivin/regula/constraints
