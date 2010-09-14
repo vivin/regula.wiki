@@ -2,9 +2,9 @@ h2. Overview
 
 @@Min@ enforces the constraint that the value of the input element must be greater than or equal to the specified value.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Min@ is:
+Syntax for @@Min@ is:
 
 bc. @Min(min=min-value[, label=label-text [, message=message-text] | message=message-text])
 
