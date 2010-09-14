@@ -1,6 +1,6 @@
 h2. Overview
 
-@@IsAlpha@ enforces the constraint the value of an input field can only contain uppercase or lowercase letters.
+@@IsAlpha@ enforces the constraint that the value of an input field can only contain uppercase or lowercase letters.
 
 h2. Usage
 
