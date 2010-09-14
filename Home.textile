@@ -23,7 +23,7 @@ bc.. jQuery(document).ready(function() {
     regula.bind(); 
 
     jQuery("#myForm").submit(function() {
-        // this functions performs the actual validation
+        // this function performs the actual validation
         var validationResults = regula.validate();
 
         for(var index in validationResults) {
