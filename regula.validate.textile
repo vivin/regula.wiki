@@ -44,8 +44,8 @@ table{border:1px solid #bebebe}.
 {background:#efefef}.|=.@constraintName@|=.*String*|The name of the constraint that failed.|
 |=.@custom@|=.*boolean*|A flag that denotes whether the constraint that failed was a custom constraint or not.|
 {background:#efefef}.|=.@constraintParameters@|=.*Map*|A map where the key is the parameter name. The value of each key is the value assigned to the parameter name in markup or programmatic binding.|
-{background:#efefef}.|=.@failingElements@|=.*Array*|Array of elements that failed the constraint. This array will only contain one element if the constraint that failed was not a form-specific constraint. Otherwise, the array can contain more than one element.|
-|=.@message@|=.*String*|The error message from the constraint. This is what you probably want to display to the user.|
+|=.@failingElements@|=.*Array*|Array of elements that failed the constraint. This array will only contain one element if the constraint that failed was not a form-specific constraint. Otherwise, the array can contain more than one element.|
+{background:#efefef}.|=.@message@|=.*String*|The error message from the constraint. This is what you probably want to display to the user.|
 
 h2. Exceptions
 
