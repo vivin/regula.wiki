@@ -1,6 +1,6 @@
 h2. Overview
 
-@@Required@ enforces the constraint that a form field is required. This constraint can apply to a text-box, dropdown, checkbox, radiobutton, or a textarea. @@Required@ is functionally equivalent to explicitly specifying @@Checked@, @@Selected@ or @@NotEmpty@ on appropriate form elements. It is suggested to use @@Required@ in place of @@Checked@, @@Selected@, or @@NotEmpty@ if you're making sure that the form element has been filled (i.e., use @@Checked@, @@Selected@ or @@NotEmpty@ when semantically appropriate).
+@@Required@ enforces the constraint that a form field is required. This constraint can apply to a text-box, dropdown, checkbox, radiobutton, or a textarea. @@Required@ is functionally equivalent to explicitly specifying @@Checked@, @@Selected@ or @@NotEmpty@ on appropriate form elements. It is suggested to use @@Required@ in place of @@Checked@, @@Selected@, or @@NotEmpty@ if you're making sure that the form element has been filled (i.e., use @@Checked@, @@Selected@, or @@NotEmpty@ when semantically appropriate).
 
 h2. Syntax
 
