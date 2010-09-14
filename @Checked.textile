@@ -10,8 +10,10 @@ bc. @Checked([label=label-text [, message=message-text] | message=message-text])
 
 h2. Parameters
 
- * @label@ – *String* – _*optional*_ – An optional field that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.
- * @message@ – *String* – _*optional*_ – An optional field that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} need to be {param1}@
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|@label@|*String*|_no_|An optional field that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.|
+{background:#efefef}.|@message@|*String*|_no_|An optional field that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be {param1}@.|
 
 h2. Examples
 
