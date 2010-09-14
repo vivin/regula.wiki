@@ -2,9 +2,9 @@ h2. Overview
 
 @@Checked@ enforces the constraint that a radio button or a checkbox must be checked. If the element in question is not checked, the constraint will fail.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Checked@ is:
+Syntax for @@Checked@ is:
 
 bc. @Checked([label=label-text [, message=message-text] | message=message-text])
 
