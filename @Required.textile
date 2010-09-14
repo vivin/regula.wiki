@@ -36,5 +36,5 @@ bc. <input id = "myTextbox"
                                     message="{label} needs to be checked", 
                                     groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
-h3=. "Next: @Checked":http://wiki.github.com/vivin/regula/selected
+h3=. "Next: @Checked":http://wiki.github.com/vivin/regula/checked
 "Previous: Constraints":http://wiki.github.com/vivin/regula/constraints
