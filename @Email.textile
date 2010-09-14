@@ -1,6 +1,8 @@
 h2. Overview
 
-@@Email@ enforces the constraint the value of an input field must be a valid email address. The constraint is enforced by matching the value against the regular expression @/[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?/@.
+@@Email@ enforces the constraint the value of an input field must be a valid email address. The constraint is enforced by matching the value against the following regular expression:
+
+bc. /[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?/
 
 h2. Usage
 
