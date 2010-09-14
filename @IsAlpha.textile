@@ -2,9 +2,9 @@ h2. Overview
 
 @@IsAlpha@ enforces the constraint that the value of an input field can only contain uppercase or lowercase letters.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@IsAlpha@ is:
+Syntax for @@IsAlpha@ is:
 
 bc. @IsAlpha([label=label-text [, message=message-text] | message=message-text])
 
