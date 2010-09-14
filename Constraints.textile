@@ -28,10 +28,10 @@ h3. Input-element-specific constraints
     * "*@Empty*":http://wiki.github.com/vivin/regula/empty – Enforces the constraint that a field must be empty.
     * "*@Pattern*":http://wiki.github.com/vivin/regula/pattern – Enforces the constraint that a field must match the specified pattern.
     * "*@Matches*":http://wiki.github.com/vivin/regula/pattern – See "Pattern":http://wiki.github.com/vivin/regula/pattern
-    * *@Email* – Enforces the constraint that the field must contain a valid email.
-    * *@IsAlpha* – Enforces the constraint that the field can only contain letters.
-    * *@IsNumeric* – Enforces the constraint that the field can only contain numbers.
-    * *@IsAlphaNumeric* – Enforces the constraint that the field can only contain letters and numbers.
+    * "*@Email*":http://wiki.github.com/vivin/regula/email – Enforces the constraint that the field must contain a valid email.
+    * "*@IsAlpha*":http://wiki.github.com/vivin/regula/isalpha – Enforces the constraint that the field can only contain letters.
+    * "*@IsNumeric*":http://wiki.github.com/vivin/regula/isnumeric – Enforces the constraint that the field can only contain numbers.
+    * "*@IsAlphaNumeric*":http://wiki.github.com/vivin/regula/isalphanumeric – Enforces the constraint that the field can only contain letters and numbers.
 
 h3. Form-specific constraints
 
