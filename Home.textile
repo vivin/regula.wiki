@@ -1,1 +1,49 @@
-Welcome to the Regula wiki!
+h1. Regula: Javascript Form Validator
+
+h2. Overview
+
+Regula is an annotation-based form-validation framework that aims to make form-validation flexible, easier, and more robust. Regula is also built to be easily extensible. Regula takes its inspiration from "Hibernate Bean Validation":http://www.hibernate.org/ annotations and uses HTML5 custom-attributes to accomplish validation. Validation in Regula centers around *constraints*. A constraint defines a set of rules that the value of an input element, or the input elements of a form, must abide by.
+
+Before talking about the constraints themselves, it will be helpful to see them in action. Using Regula is very simple. You can create your form as your normally would, but this time you add constraints on fields that require them:
+
+bc. <input id = "myInput"
+       class = "regula-validation"
+       type = "text"
+       data-constraints = '@NotEmpty @IsNumeric @Between(min=1, max=5)'>
+
+This snippet of code defines a text-box that cannot be empty and that can only contain numeric values between 1 and 5 (both inclusive). Of course, simply adding the constraints is not enough. You actually have to start the validation and inspect the results. That is easily done in the following manner (example uses jQuery):
+
+bc.. jQuery(document).ready(function() {
+    // must call regula.binnd() first. The best place would be in an
+    // onload handler. This function looks for elements with
+    // a class name of "regula-validation" and binds the
+    // appropriate constraints to the elements
+
+    regula.bind(); 
+
+    jQuery("#myForm").submit(function() {
+        // this functions performs the actual validation
+        var validationResults = regula.validate();
+
+        for(var index in validationResults) {
+             var validationResult = validationResults[index];
+             alert(validationResult.message);
+        }
+    });
+});
+
+p. Don't worry too much about the @validationResults@ array or the @validationResult@ object. That will be covered later. The above example simply demonstrates the use of the validation framework.
+
+h2. Constraints
+
+As mentioned before, validation in Regula centers around constraints. Constraints take the following form (in general):
+
+bc. @constraint-name(
+   param-1=value-1, 
+   .., 
+   param-n=value-n
+   [, label=label-text]
+   [, message=message-text]
+);
+
+(to be continued)
