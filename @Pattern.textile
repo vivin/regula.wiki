@@ -45,5 +45,5 @@ bc. <input id = "socialSecurity"
                                     label="social security number",
                                     message="That does not seem to be a valid {label}")' />
 
-h3=. "Next: @NotEmpty":http://wiki.github.com/vivin/regula/notempty
-"Previous: @Min":http://wiki.github.com/vivin/regula/min
+h3=. "Next: @Email":http://wiki.github.com/vivin/regula/email
+"Previous: @Empty":http://wiki.github.com/vivin/regula/empty
