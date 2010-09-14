@@ -54,7 +54,7 @@ bc. <input id = "theAnswerToLifeTheUniverseAndEverything"
        class = "regula-validation"
        data-constraints = "@MustBe42" />
 
-h3. A constraint that accepts parameters:
+h3. A constraint that accepts parameters
 
 h4. Javascript:
 
