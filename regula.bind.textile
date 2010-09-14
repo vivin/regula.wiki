@@ -6,7 +6,7 @@ h2. Syntax
 
 Syntax for @@regula.bind@ is:
 
-bc. regula.bind()
+bc. regula.bind();
 
 h2. Parameters
 
