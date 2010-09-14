@@ -1,6 +1,6 @@
 h2. Overview
 
-@regula.custom@ lets you create a custom constraint, which you can then use in your markup. @regula.custom@ must be called before @regula.bind@, otherwise @bind@ will not know that a custom constraint has been defined, and will throw an exception when it encounters that custom constraint.
+@regula.custom@ lets you create a custom constraint, which you can then use in your markup. @regula.custom@ must be called before "regula._bind_":http://wiki.github.com/vivin/regula/regulabind, otherwise @bind@ will not know that a custom constraint has been defined, and will throw an exception when it encounters that custom constraint in the markup.
 
 h2. Syntax
 
