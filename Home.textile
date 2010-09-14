@@ -46,4 +46,25 @@ bc. @constraint-name(
    [, message=message-text]
 );
 
+As can be seen, the constraints take named parameters. They also take two optional parameters called @label@ and @message@. The @message@ parameter specifies the error message to display when the constraint fails. If this parameter is not provided, the default message is used. The value of the message parameter is a regular string, which can contain interpolated values. For example, assume you had @message="{label} is lesser than {max}"@. In this case, the value of @label@ is substituted for @{label}@, and the value of the parameter @max@ is substituted for @{max}@. This lets you create customizable error messages.
+
+h3. Default Constraints
+
+Regula comes with fourteen default constraints, out of which two are form-specific constraints. Form-specific constraints only apply to forms (as a whole) while the other constraints apply to input elements.
+
+    * @Checked – Enforces the constraint that a checkbox or a radio button must be checked.
+    * @Selected – Enforces the constraint that a select box must be selected. Right now, it checks for this by looking at the selectedIndex property. If it is zero, it assumes that the box is unselected. The reason I’ve done this is because in most cases select boxes have a “Please select a value” option at the very top. I’m open to suggestions if anyone thinks this is not a good idea.
+    * @Max(max=n) – Enforces the constraint that a field (technically speaking, the value of a field) can only hold a number that is less than or equal to n.
+    * @Min(min=n) – Enforces the constraint that a field (technically speaking, the value of a field) can only hold a number that is greater than or equal to n.
+    * @Range(max=n, min=m) or @Between(max=n, min=m) – Enforces the constraint that a field (technically speaking, the value of a field) can only hold a number that is less than or equal to n and greater than or equal to m.
+    * @NotEmpty – Enforces the constraint that a field cannot be empty.
+    * @Empty – Enforces the constraint that a field must be empty.
+    * @Pattern(pattern=/regexp/) or @Matches(pattern=/regexp/) – Enforces the constraint that a field must match the the regular expression regexp.
+    * @Email – Enforces the constraint that the field must contain a valid email.
+    * @IsAlpha – Enforces the constraint that the field can only contain letters (A-Z and a-z).
+    * @IsNumeric – Enforces the constraint that the field can only contain numbers (0-9).
+    * @IsAlphaNumeric – Enforces the constraint that the field can only contain letters and numbers (A-Z, a-z, and 0-9).
+    * @CompletelyFilled – Enforces the form-specific constraint that all fields in the form must be filled.
+    * @PasswordsMatch(field1=”id_of_first_password_field”, field2=”id_of_second_password_field”) – Enforces the constraint that the values of the password fields specified, must match.
+
 (to be continued)
