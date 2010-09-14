@@ -50,4 +50,4 @@ bc. <input id = "socialSecurity"
                                     message="That does not seem to be a valid {label}")' />
 
 h3=. "Next: @Email":http://wiki.github.com/vivin/regula/email
-"Previous: @Empty":http://wiki.github.com/vivin/regula/empty
+"Previous: @Blank":http://wiki.github.com/vivin/regula/blank
