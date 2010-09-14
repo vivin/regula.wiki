@@ -42,7 +42,9 @@ It is possible to overwrite groups in two cases. The first case is when @overwri
 
 The things we have to consider when overwriting groups are very simple. There are two cases. The first case is that we are adding the constraint to a group that it _did not_ belong to before, and the second case is that we are _removing_ the constraint from a group that it belonged to before. Adding groups is trivial, but we have to be careful about removing from groups. It turns out that the groups we need to remove a constraint from can be figured out by a simple formula. Assume that the old set of groups is G ~o~ and the new set of groups is G ~n~. Then G ~r~, the groups that we need to remove, is given by the formula:
 
-(G ~o~ ∪ G ~n~) - G ~n~
+G ~r~ = (G ~o~ ∪ G ~n~) - G ~n~
+
+So if the old set of groups was @["First", "Second", "Third"]@ and the new set of groups is @["Second", "Fourth", "Fifth"]@, the groups we need to remove are @["First", "Third"]@.
 
 h2. Return Values
 
