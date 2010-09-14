@@ -6,11 +6,43 @@ h2. Syntax
 
 Syntax for @regula.bind@ is:
 
-bc. regula.bind();
+bc. regula.bind([options]);
 
 h2. Parameters
 
-%{font-size:12pt}_None_%
+If you're providing options, @bind@ expects them in the form of an object literal. The attributes of the object literal are treated as parameters:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@element@|=."*element*":https://developer.mozilla.org/en/DOM/element|=._yes_|The element to which you want to bind the constraint(s).|
+{background:#efefef}.|=.@constraints@|=.*Array*|=._yes_|An array of object literals that define a constraint (see below for more details).|
+
+A constraint within the array of constraints is an object literal with the following properties:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@constraintType@|=."*Constraint*":http://wiki.github.com/vivin/regula/regulaconstraint|=._yes_|The type of the constraint that you want to bind to this element.|
+{background:#efefef}.|=.@overwriteConstraint@|=.*boolean*|=._no_|A flag that tells regula if you want to completely overwrite a constraint that was previously bound to this element (see Overwriting Behavior below, for more information).|
+|=.@overwriteParameters@|=.*boolean*|=._no_|A flag that tells regula if you want to overwrite the parameters of a constraint that was previously bound to this element (see Overwriting Behavior below, for more information).|
+{background:#efefef}.|=.@params@|=.*Map*|=._no_|A map, or associative array of parameters that you want to pass to this constraint. For example @{max: 5, min:10, message: "Needs to be between {max} and {min}", groups=[regula.Group.FirstGroup, regula.Group.SecondGroup, "NewGroup"]}@. Pay special attention to the @groups@ parameter. If you are specifying groups, you need to pass them as an array. Each element can either be a "*Group*":http://wiki.github.com/vivin/regula/regulagroup, or a *String* if you are specifying a new group.|
+
+h2. Overwriting Behavior
+
+Overwriting comes into play only when dealing with constraints that have been previously bound to an element. Overwriting behavior depends on the values of @overwriteConstraint@ and @overwriteParameter@. The overall behavior can be summarized by this truth table:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.overwiteConstraint|_.overwriteParameter|_.Behavior|
+|=._false_|=._false_|Existing parameters are _not_ overwritten. Parameters are combined constructively. If the user specifies a parameter that has been previously defined, the value is ignored and the old value remains in play.|
+{background:#efefef}.|=._false_|=._true_|Parameters are combined destructively. This means that if the user specifies a parameter that has been previously defined, the new value overwrite the old (previously defined) value. Overwiting is especially important when it involves groups. See Overwriting Groups for more information.|
+|=._true_|=._X_|The constraint is completely written. When @overwriteConstraint@ is true, the value of @overwriteParameter@ is irrelevant. The behavior of @regula.bind@ is now as if you were binding the constraint to element for the very first time. Of course, there are certain considerations to be made if groups are involved. See Overwriting Groups for more information.|
+
+h2. Overwriting Groups
+
+It is possible to overwrite groups in two cases. The first case is when @overwriteParameter@ is _true_ and you're passing in a @groups@ parameter that overwrites the previous value for the @groups@ parameter. The second case is when @overwriteConstraint@ is _true_ and you're also passing in a @groups@ parameter. In this case you're completely overwriting the old constraint and so the @groups@ parameter will be overwritten for sure. In both these cases, assume that the new array of groups being sent in is different from the old one.
+
+The things we have to consider when overwriting groups are very simple. There are two cases. The first case is that we are adding the constraint to a group that it _did not_ belong to before, and the second case is that we are _removing_ the constraint from a group that it belonged to before. Adding groups is trivial, but we have to be careful about removing from groups. It turns out that the groups we need to remove a constraint from can be figured out by a simple formula. Assume that the old set of groups is G ~o~ and the new set of groups is G ~n~. Then G ~r~, the groups that we need to remove, is given by the formula:
+
+(G ~o~ ∪ G ~n~) - G ~n~
 
 h2. Return Values
 
