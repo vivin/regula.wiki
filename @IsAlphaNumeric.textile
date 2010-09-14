@@ -2,9 +2,9 @@ h2. Overview
 
 @@IsAlphaNumeric@ enforces the constraint that the value of an input field can only contain letters and/or numbers.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@IsAlphaNumeric@ is:
+Syntax for @@IsAlphaNumeric@ is:
 
 bc. @IsNumeric([label=label-text [, message=message-text] | message=message-text])
 
