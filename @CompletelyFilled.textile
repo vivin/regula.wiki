@@ -2,9 +2,9 @@ h2. Overview
 
 @@CompletelyFilled@ is a form-specific constraint that ensures all fields in the form are non-empty and have been checked or selected. This constraint can only be attached to forms. Attaching it to regular input elements will result in an error.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@CompletelyFilled@ is:
+Syntax for @@CompletelyFilled@ is:
 
 bc. @CompletelyFilled([label=label-text [, message=message-text] | message=message-text])
 
