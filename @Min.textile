@@ -6,10 +6,9 @@ h2. Syntax
 
 Syntax for @@Min@ is:
 
-bc. @Min(value=min-value , 
-    [label=label-text] ,
-    [message=message-text] ,
-    [groups=array-of-group-names])
+bc. @Min(value=min-value , [label=label-text] ,
+                [message=message-text] ,
+                [groups=array-of-group-names])
 
 h2. Parameters
 
