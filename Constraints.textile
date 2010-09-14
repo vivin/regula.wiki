@@ -39,4 +39,4 @@ h3. Form-specific constraints
     * "*@PasswordsMatch*":http://wiki.github.com/vivin/regula/passwordsmatch – Enforces the constraint that the values of the password fields must match.
 
 h3=. "Next: @Checked":http://wiki.github.com/vivin/regula/checked
-"Previous: Constraints":http://wiki.github.com/vivin/regula/constraints 
+"Previous: Home":http://wiki.github.com/vivin/regula/home
