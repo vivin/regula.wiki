@@ -36,7 +36,7 @@ table{border:1px solid #bebebe}.
 
 h2. Return Values
 
-@validate@ returns an array of @ValidationResult@ object-literals. Each @ValidationResult@ object has the following properties:
+@validate@ returns an array of @ConstraintViolation@ object-literals. Each @ConstraintViolation@ object has the following properties:
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Description|
@@ -55,12 +55,12 @@ h2. Examples
 
 h3. Validating everything
 
-bc.. var validationResults = regula.validate();
+bc.. var constraintViolations = regula.validate();
 var messages = "";
 
-for(var index in validationResults) {
-      var validationResult = validationResults[index];
-      messages += validationResult.message + "\n";
+for(var index in constraintViolations) {
+      var constraintViolation = constraintViolation[index];
+      messages += constraintViolation.message + "\n";
 }
 
 if(messages != "") {
@@ -69,12 +69,12 @@ if(messages != "") {
 
 h3. Validating a single element
 
-bc.. var validationResults = regula.validate({elementId: "someElementId");
+bc.. var constraintViolations = regula.validate({elementId: "someElementId");
 var messages = "";
 
-for(var index in validationResults) {
-      var validationResult = validationResults[index];
-      messages += validationResult.message + "\n";
+for(var index in constraintViolations) {
+      var constraintViolation = constraintViolations[index];
+      messages += constraintViolation.message + "\n";
 }
 
 if(messages != "") {
@@ -83,8 +83,8 @@ if(messages != "") {
 
 h3. Validating a single element against a single constraint
 
-bc.. var validationResults = regula.validate({elementId: "someElementId", constraintType: regula.ConstraintType.NotEmpty});
-var message = validationResults[0].message;
+bc.. var constraintViolations = regula.validate({elementId: "someElementId", constraintType: regula.ConstraintType.NotEmpty});
+var message = constraintViolations[0].message;
 
 if(message != "") {
    alert(messages);
@@ -92,12 +92,12 @@ if(message != "") {
 
 h3. Validating a series of validation groups
 
-bc.. var validationResults = regula.validate({groups: [regula.Group.FirstGroup, regula.Group.SecondGroup]});
+bc.. var constraintViolations = regula.validate({groups: [regula.Group.FirstGroup, regula.Group.SecondGroup]});
 var messages = "";
 
-for(var index in validationResults) {
-      var validationResult = validationResults[index];
-      messages += validationResult.message + "\n";
+for(var index in constraintViolations) {
+      var constraintViolation = constraintViolations[index];
+      messages += constraintViolation.message + "\n";
 }
 
 if(messages != "") {
