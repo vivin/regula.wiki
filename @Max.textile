@@ -36,7 +36,7 @@ bc. <input id = "age"
        type = "text"
        class = "regula-validation"
        data-constraints = '@Max(max=17, label="age", 
-                               message="Your {label} needs to be lesser than or equal to {max}", groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+                                message="Your {label} needs to be lesser than or equal to {max}", groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 
 h3=. "Next: @Min":http://wiki.github.com/vivin/regula/min
 "Previous: @Selected":http://wiki.github.com/vivin/regula/selected
