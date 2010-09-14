@@ -6,7 +6,8 @@ h2. Usage
 
 Usage for @@Range@ is:
 
-bc. @Min(min=min-value, max=max-value[, label=label-text [, message=message-text] | message=message-text])
+bc. @Range(min=min-value, 
+       max=max-value[, label=label-text [, message=message-text] | message=message-text])
 
 h2. Parameters
 
