@@ -34,4 +34,4 @@ bc.. jQuery(document).ready(function() {
 
 p. Don't worry too much about the @validationResults@ array or the @validationResult@ object. That will be covered later. The above example simply demonstrates the use of the validation framework.
 
-h3>. "Next: Constraints":http://wiki.github.com/vivin/regula/constraints
+h3=. "Next: Constraints":http://wiki.github.com/vivin/regula/constraints
