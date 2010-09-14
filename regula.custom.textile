@@ -38,7 +38,7 @@ h3. A constraint that accepts no parameters
 
 h4. Javascript:
 
-bc. regula.custom({
+bc.     regula.custom({
         name: "MustBe42",
         defaultMessage: "The answer must be equal to \"42\"",
         validator: function() {
@@ -58,7 +58,7 @@ h3. A constraint that accepts parameters
 
 h4. Javascript:
 
-bc. regula.custom({
+bc.     regula.custom({
         name: "DivisibleBy",
         defaultMessage: "{label} must be divisible by {divisor}",
         params: ["divisor"],
@@ -82,7 +82,7 @@ This is an example of a form-specific constraint. The example is essentially an 
 
 h4. Javascript:
 
-bc.. regula.custom({
+bc..     regula.custom({
         name: "PasswordsMatch",
         formSpecific: true,
         defaultMessage: "Passwords do not match!",
