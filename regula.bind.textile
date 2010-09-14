@@ -35,4 +35,4 @@ bc. function onDOMReadyHandler() {
 }
 
 h3=. "Next: regula._custom_":http://wiki.github.com/vivin/regula/custom
-"Previous: @PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
+"Previous: API":http://wiki.github.com/vivin/regula/api
