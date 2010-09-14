@@ -21,9 +21,9 @@ h3. Input-element-specific Constraints
     * "*@Checked*":http://wiki.github.com/vivin/regula/checked – Enforces the constraint that a checkbox or a radio button must be checked.
     * "*@Selected*":http://wiki.github.com/vivin/regula/selected – Enforces the constraint that a select box must be selected. 
     * "*@Max*":http://wiki.github.com/vivin/regula/max – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
-    * *@Min* – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
-    * *@Range* – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
-    * *@Between* – See Range
+    * "*@Min*":http://wiki.github.com/vivin/regula/min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
+    * "*@Range*":http://wiki.github.com/vivin/regula/range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
+    * "*@Between*":http://wiki.github.com/vivin/regula/range – See "Range":http://wiki.github.com/vivin/regula/range
     * *@NotEmpty* – Enforces the constraint that a field cannot be empty.
     * *@Empty* – Enforces the constraint that a field must be empty.
     * *@Pattern* – Enforces the constraint that a field must match the specified pattern.
