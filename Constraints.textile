@@ -39,5 +39,5 @@ h3. Form-specific constraints
     * "*@CompletelyFilled*":http://wiki.github.com/vivin/regula/completelyfilled – Enforces the form-specific constraint that all fields in the form must be filled.
     * "*@PasswordsMatch*":http://wiki.github.com/vivin/regula/passwordsmatch – Enforces the constraint that the values of the password fields must match.
 
-h3=. "Next: @Checked":http://wiki.github.com/vivin/regula/checked
+h3=. "Next: @Required":http://wiki.github.com/vivin/regula/required
 "Previous: Home":http://wiki.github.com/vivin/regula/home
