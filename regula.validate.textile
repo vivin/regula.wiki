@@ -1,0 +1,79 @@
+h2. Overview
+
+@regula.validate@ performs the actual validation. When "regula._bind_":http://wiki.github.com/vivin/regula/regulabind runs, it builds a list of elements and all constraints bound to an element. With @regula.validate@ it is possible to validate all elements and constraints, a specific element, or a specific element with a specific constraint (assuming that constraint has been bound to the element).
+
+h2. Syntax
+
+Syntax for @regula.validate@ is:
+
+bc. regula.validate([elementId[, constraintType]]);
+
+h2. Parameters
+
+@validate@ has two optional parameters:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@elementId@|=.*String*|=._no_|The id of the element that you want to validate.|
+{background:#efefef}.|=.@constraintType@|=."*ConstraintType*":http://wiki.github.com/vivin/regula/regulaconstrainttype|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
+
+h2. Return Values
+
+@validate@ returns an array of @ValidationResult@ object-literals. Each @ValidationResult@ object has the following properties:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Description|
+|=.@constraintName@|=.*String*|The name of the constraint that failed.|
+{background:#efefef}.|=.@custom@|=.*boolean*|A flag that denotes whether the constraint that failed was a custom constraint or not.|
+|=.@constraintParameters@|=.*Array*|The parameters that this constraint accepts.|
+{background:#efefef}.|=.@receivedParameters@|=.*Map*|A map where the key is the parameter name. The value of each key is the value assigned to the parameter name in markup.|
+|=.@failingElements@|=.*Array*|Array of elements that failed the constraint. This array will only contain one element if the constraint that failed was not a form-specific constraint. Otherwise, the array can contain more than one element.|
+{background:#efefef}.|=.@message@|=.*String*|The error message from the constraint. This is what you probably want to display to the user.|
+
+h2. Exceptions
+
+@validate@ will throw an exception if you either try to validate an element that has no constraints attached to it, or if you try to validate an element with a constraint that has not been bound to the element.
+
+h2. Examples
+
+h3. Validating everything
+
+bc.. var validationResults = regula.validate();
+var messages = "";
+
+for(var index in validationResults) {
+      var validationResult = validationResults[index];
+      messages += validationResult.message + "\n";
+}
+
+if(messages != "") {
+   alert(messages);
+}
+
+h3. Validating a single element
+
+bc.. var validationResults = regula.validate("someElementId");
+var messages = "";
+
+for(var index in validationResults) {
+      var validationResult = validationResults[index];
+      messages += validationResult.message + "\n";
+}
+
+if(messages != "") {
+   alert(messages);
+}
+
+h3. Validating a single element against a single constraint
+
+bc.. var validationResults = regula.validate("someElementId", regula.ConstraintType.NotEmpty);
+var message = validationResults[0].message;
+
+if(message != "") {
+   alert(messages);
+}
+
+p. *Note*: It is also possible to validate against a custom constraint. Whenever you add a custom constraint, "regula.ConstraintType":http://wiki.github.com/vivin/regula/regulaconstrainttype is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.ConstraintType.MyCustomConstraint@.
+
+h3=. "Next: regula.ConstraintType":http://wiki.github.com/vivin/regula/regulaconstrainttype
+"Previous: regula._override_":http://wiki.github.com/vivin/regula/regulaoverride
