@@ -1,0 +1,49 @@
+h2. Overview
+
+@@Pattern@ (or its alias @@Matches@) enforces the constraint that the value of the input element must match the specified regular expression.
+
+h2. Usage
+
+Usage for @@Pattern@ is:
+
+bc. @Pattern(pattern=regular-expression, 
+         [flags=regular-expression-flags 
+          [, label=label-text [, message=message-text] | message=message-text]
+         ])
+
+h2. Parameters
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@pattern@|=.*Regular Expression*|=._yes_|A required parameter that specifies the regular expression to match against.|
+{background:#efefef}.|=.@flags@|=.*Numeric*|=._no_|An optional parameter that specifies flags to the regular expression.|
+|=.@label@|=.*String*|=._no_|An optional parameter that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.|
+{background:#efefef}.|=.@message@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @The value is not a valid {label}@.|
+
+h2. Examples
+
+h3. Basic usage:
+
+bc. <input id = "socialSecurity"
+       name = "socialSecurity"
+       class = "regula-validation"
+       data-constraints = '@Pattern(pattern=/[0-9]{3}-[0-9]{2}-[0-9]{4}/)' />
+
+h3. Using @flags@:
+
+bc. <input id = "licensePlateNumber"
+       name = "licensePlateNumber"
+       class = "regula-validation"
+       data-constraints = '@Pattern(pattern=/[0-9]{3}-[A-Z]{3}/, flags="i")' />
+
+h3. Usage with optional parameters:
+
+bc. <input id = "socialSecurity"
+       name = "socialSecurity"
+       class = "regula-validation"
+       data-constraints = '@Pattern(pattern=/[0-9]{3}-[0-9]{2}-[0-9]{4}/, 
+                                    label="social security number",
+                                    message="That does not seem to be a valid {label}")' />
+
+h3=. "Next: @NotEmpty":http://wiki.github.com/vivin/regula/notempty
+"Previous: @Min":http://wiki.github.com/vivin/regula/min
