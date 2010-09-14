@@ -35,7 +35,9 @@ h3. Usage with optional parameters:
 bc. <select id = "mySelect"
        name = "mySelect"
        class = "regula-validation"
-       data-constraints = '@Selected(label="fruit", message="You need to select a {label}", groups=[FirstGroup, SecondGroup, ThirdGroup]'>
+       data-constraints = '@Selected(label="fruit", 
+                                    message="You need to select a {label}", 
+                                    groups=[FirstGroup, SecondGroup, ThirdGroup]'>
    <option value = "0">Please select a fruit</option>
    <option value = "1">Strawberry</option>
    <option value = "2">Orange</option>
