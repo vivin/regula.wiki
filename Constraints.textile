@@ -25,8 +25,10 @@ h3. Input-element-specific constraints
     * "*@Min*":http://wiki.github.com/vivin/regula/min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
     * "*@Range*":http://wiki.github.com/vivin/regula/range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
     * "*@Between*":http://wiki.github.com/vivin/regula/range – See "*@Range*":http://wiki.github.com/vivin/regula/range
-    * "*@NotEmpty*":http://wiki.github.com/vivin/regula/notempty – Enforces the constraint that a field cannot be empty.
-    * "*@Empty*":http://wiki.github.com/vivin/regula/empty – Enforces the constraint that a field must be empty.
+    * "*@NotBlank*":http://wiki.github.com/vivin/regula/notblank – Enforces the constraint that a field cannot be blank.
+    * "*@NotEmpty*":http://wiki.github.com/vivin/regula/notblank – See "*@NotBlank*":http://wiki.github.com/vivin/regula/notblank
+    * "*@Blank*":http://wiki.github.com/vivin/regula/blank – Enforces the constraint that a field must be blank.
+    * "*@Empty*":http://wiki.github.com/vivin/regula/blank – See "*@Blank*":http://wiki.github.com/vivin/regula/blank
     * "*@Pattern*":http://wiki.github.com/vivin/regula/pattern – Enforces the constraint that a field must match the specified pattern.
     * "*@Matches*":http://wiki.github.com/vivin/regula/pattern – See "*@Pattern*":http://wiki.github.com/vivin/regula/pattern
     * "*@Email*":http://wiki.github.com/vivin/regula/email – Enforces the constraint that the field must contain a valid email.
