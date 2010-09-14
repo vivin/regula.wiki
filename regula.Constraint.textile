@@ -1,0 +1,26 @@
+h2. Overview
+
+@regula.Constraint@ is similar to an enum, and provides a convenient way to refer to constraints without using "magic" strings. Javascript does not have true enums, so technically @Constraint@ is simply a map. *Although the individual types in the map resolve to integer values, _do not_ rely on the actual integer value. It is safer to use the enum itself*.
+
+h2. Available types:
+* *Required*
+* *Checked*
+* *Selected*
+* *Max*
+* *Min*
+* *Range*
+* *Between*
+* *NotEmpty*
+* *Empty*
+* *Pattern*
+* *Matches*
+* *Email*
+* *IsAlpha*
+* *IsNumeric*
+* *IsAlphaNumeric*
+* *CompletelyFilled*
+* *PasswordsMatch*
+
+*Note*: Whenever you add a custom constraint, @Constraint@ is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.Constraint.MyCustomConstraint@.
+
+h3=. "Previous: regula.validate":http://wiki.github.com/vivin/regula/regulavalidate
