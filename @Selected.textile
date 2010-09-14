@@ -2,9 +2,9 @@ h2. Overview
 
 @@Selected@ enforces the constraint that a select box must be selected. The constraint validates somewhat by convention; if the @selectedIndex@ property of the select box is @0@, then the select box is assumed to be unselected because in most cases the "unselected" value is usually the very first option in the select box.
 
-h2. Usage
+h2. Syntax
 
-Usage for @@Selected@ is:
+Syntax for @@Selected@ is:
 
 bc. @Selected([label=label-text [, message=message-text] | message=message-text])
 
