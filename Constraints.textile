@@ -23,11 +23,11 @@ h3. Input-element-specific constraints
     * "*@Max*":http://wiki.github.com/vivin/regula/max – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
     * "*@Min*":http://wiki.github.com/vivin/regula/min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
     * "*@Range*":http://wiki.github.com/vivin/regula/range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
-    * "*@Between*":http://wiki.github.com/vivin/regula/range – See "Range":http://wiki.github.com/vivin/regula/range
+    * "*@Between*":http://wiki.github.com/vivin/regula/range – See "*@Range*":http://wiki.github.com/vivin/regula/range
     * "*@NotEmpty*":http://wiki.github.com/vivin/regula/notempty – Enforces the constraint that a field cannot be empty.
     * "*@Empty*":http://wiki.github.com/vivin/regula/empty – Enforces the constraint that a field must be empty.
     * "*@Pattern*":http://wiki.github.com/vivin/regula/pattern – Enforces the constraint that a field must match the specified pattern.
-    * "*@Matches*":http://wiki.github.com/vivin/regula/pattern – See "Pattern":http://wiki.github.com/vivin/regula/pattern
+    * "*@Matches*":http://wiki.github.com/vivin/regula/pattern – See "*@Pattern*":http://wiki.github.com/vivin/regula/pattern
     * "*@Email*":http://wiki.github.com/vivin/regula/email – Enforces the constraint that the field must contain a valid email.
     * "*@IsAlpha*":http://wiki.github.com/vivin/regula/isalpha – Enforces the constraint that the field can only contain letters.
     * "*@IsNumeric*":http://wiki.github.com/vivin/regula/isnumeric – Enforces the constraint that the field can only contain numbers.
