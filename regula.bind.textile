@@ -21,7 +21,7 @@ A constraint within the array of constraints is an object literal with the follo
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
-|=.@constraintType@|=."*Constraint*":http://wiki.github.com/vivin/regula/regulaconstraint|=._yes_|The type of the constraint that you want to bind to this element.|
+|=.@constraintType@|=."*Constraint*":http://github.com/vivin/regula/regula,constraint|=._yes_|The type of the constraint that you want to bind to this element.|
 {background:#efefef}.|=.@overwriteConstraint@|=.*boolean*|=._no_|A flag that tells regula if you want to completely overwrite a constraint that was previously bound to this element (see Overwriting Behavior below, for more information).|
 |=.@overwriteParameters@|=.*boolean*|=._no_|A flag that tells regula if you want to overwrite the parameters of a constraint that was previously bound to this element (see Overwriting Behavior below, for more information).|
 {background:#efefef}.|=.@params@|=.*Map*|=._no_|A map, or associative array of parameters that you want to pass to this constraint. For example @{max: 5, min:10, message: "Needs to be between {max} and {min}", groups=[regula.Group.FirstGroup, regula.Group.SecondGroup, "NewGroup"]}@. Pay special attention to the @groups@ parameter. If you are specifying groups, you need to pass them as an array. Each element can either be a "*Group*":http://wiki.github.com/vivin/regula/regulagroup, or a *String* if you are specifying a new group.|
@@ -60,19 +60,24 @@ h2. Examples
 
 h3. With jQuery:
 
-bc. jQuery(document).ready(function() {
+```js
+jQuery(document).ready(function() {
    regula.bind();
 });
+```
 
 h3. Without jQuery, and assuming that there is code that binds the following function to the appropriate event:
 
-bc. function onDOMReadyHandler() {
+```js
+function onDOMReadyHandler() {
    regula.bind();
 }
+```
 
 h3. With parameters
 
-bc. regula.bind({
+```js
+regula.bind({
    element: document.getElementById("age"),
    constraints: [
      {constraintType: regula.Constraint.Min,
@@ -83,6 +88,7 @@ bc. regula.bind({
      }
    ]
 });
+```
 
-h3=. "Next: regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
-"Previous: API":http://wiki.github.com/vivin/regula/api
+h3=. "Next: regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
+"Previous: API":http://github.com/vivin/regula/wiki/api
