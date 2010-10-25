@@ -1,6 +1,6 @@
 h2. Overview
 
-@regula.validate@ performs the actual validation. When "regula._bind_":http://wiki.github.com/vivin/regula/regulabind runs, it builds a list of validation groups, elements, and all constraints bound to an element. With @regula.validate@ it is possible to validate any combination of groups, elements, and constraints (assuming that an element has been bound to a constraint, and that constraint is in a specific group).
+@regula.validate@ performs the actual validation. When "regula._bind_":http://github.com/vivin/regula/wiki/regula.bind runs, it builds a list of validation groups, elements, and all constraints bound to an element. With @regula.validate@ it is possible to validate any combination of groups, elements, and constraints (assuming that an element has been bound to a constraint, and that constraint is in a specific group).
 
 h2. Syntax
 
@@ -14,10 +14,10 @@ h2. Parameters
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
-|=.@groups@|=.*Array*|=._no_|An array of "*Group*":http://wiki.github.com/vivin/regula/regulagroup values.|
+|=.@groups@|=.*Array*|=._no_|An array of "*Group*":http://github.com/vivin/regula/wiki/regula.group values.|
 {background:#efefef}.|=.@elementId@|=.*String*|=._no_|ID of the element against which you want to run validation.|
-|=.@constraintType@|=."*Constraint*":http://wiki.github.com/vivin/regula/regulaconstrainttype|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
-{background:#efefef}.|=.@independent@|=.*boolean*|=._no_|A flag that specifies the behavior of validation. Defaults to @true@. This flag comes into play when an array of groups is provided. Validation runs through the groups provided in order. If @independent@ is @false@, validation will stop once it encounters a constraint violatin in any group and _will not proceed to the next validation group_. The opposite takes place if @independent@ is @true@ (i.e., validation proceeds for all the groups provided regardless of constraint violations)|
+|=.@constraintType@|=."*Constraint*":http://github.com/vivin/regula/wiki/regula.constraint|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
+{background:#efefef}.|=.@independent@|=.*boolean*|=._no_|A flag that specifies the behavior of validation. Defaults to @true@. This flag comes into play when an array of groups is provided. Validation runs through the groups provided in order. If @independent@ is @false@, validation will stop once it encounters a constraint violation in any group and _will not proceed to the next validation group_. The opposite takes place if @independent@ is @true@ (i.e., validation proceeds for all the groups provided regardless of constraint violations)|
 
 h3. Validation Behavior
 
@@ -55,7 +55,8 @@ h2. Examples
 
 h3. Validating everything
 
-bc.. var constraintViolations = regula.validate();
+```js
+ var constraintViolations = regula.validate();
 var messages = "";
 
 for(var index in constraintViolations) {
@@ -66,10 +67,12 @@ for(var index in constraintViolations) {
 if(messages != "") {
    alert(messages);
 }
+```
 
 h3. Validating a single element
 
-bc.. var constraintViolations = regula.validate({elementId: "someElementId");
+```js
+var constraintViolations = regula.validate({elementId: "someElementId");
 var messages = "";
 
 for(var index in constraintViolations) {
@@ -80,19 +83,23 @@ for(var index in constraintViolations) {
 if(messages != "") {
    alert(messages);
 }
+```
 
 h3. Validating a single element against a single constraint
 
-bc.. var constraintViolations = regula.validate({elementId: "someElementId", constraintType: regula.ConstraintType.NotEmpty});
+```js
+var constraintViolations = regula.validate({elementId: "someElementId", constraintType: regula.ConstraintType.NotEmpty});
 var message = constraintViolations[0].message;
 
 if(message != "") {
    alert(messages);
 }
+```
 
 h3. Validating a series of validation groups
 
-bc.. var constraintViolations = regula.validate({groups: [regula.Group.FirstGroup, regula.Group.SecondGroup]});
+```js
+var constraintViolations = regula.validate({groups: [regula.Group.FirstGroup, regula.Group.SecondGroup]});
 var messages = "";
 
 for(var index in constraintViolations) {
@@ -103,8 +110,9 @@ for(var index in constraintViolations) {
 if(messages != "") {
    alert(messages);
 }
+```
 
-p. *Note*: It is also possible to validate against a custom constraint. Whenever you add a custom constraint, "regula.Constraint":http://wiki.github.com/vivin/regula/regulaconstrainttype is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.Constraint.MyCustomConstraint@.
+p. *Note*: It is also possible to validate against a custom constraint. Whenever you add a custom constraint, "regula.Constraint":http://github.com/vivin/regula/wiki/regula.constraint is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.Constraint.MyCustomConstraint@.
 
-h3=. "Next: regula.Constraint":http://wiki.github.com/vivin/regula/regulaconstraint
-"Previous: regula._override_":http://wiki.github.com/vivin/regula/regulaoverride
+h3=. "Next: regula.Constraint":http://github.com/vivin/regula/wiki/regula.constraint
+"Previous: regula._override_":http://github.com/vivin/regula/wiki/regula.override
