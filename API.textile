@@ -4,17 +4,17 @@ The Regula API is very simple, yet powerful. It lets you bind constraints to the
 
 h3. Constraints API
 
-    * "*regula._bind_*":http://wiki.github.com/vivin/regula/regulabind – Binds constraints defined in HTML to the actual elements, or performs programmatic binding.
-    * "*regula._custom_*":http://wiki.github.com/vivin/regula/regulacustom – Defines a custom constraint. 
-    * "*regula._override_*":http://wiki.github.com/vivin/regula/regulaoverride – Overrides an already-defined constraint.
+    * "*regula._bind_*":http://github.com/vivin/regula/wiki/regula.bind – Binds constraints defined in HTML to the actual elements, or performs programmatic binding.
+    * "*regula._custom_*":http://github.com/vivin/regula/wiki/regula.custom – Defines a custom constraint. 
+    * "*regula._override_*":http://github.com/vivin/regula/wiki/regula.override – Overrides an already-defined constraint.
 
 h3. Validation API
 
-    * "*regula._validate_*":http://wiki.github.com/vivin/regula/regulavalidate – Performs validation.
+    * "*regula._validate_*":http://github.com/vivin/regula/wiki/regula.validate – Performs validation.
 
 h3. Enums
 
-    * "*regula.ConstraintType*":http://wiki.github.com/vivin/regula/regulaconstrainttype – An enum (kind of) for constraint types.
+    * "*regula.ConstraintType*":http://github.com/vivin/regula/wiki/regula.ConstraintType – An enum (kind of) for constraint types.
 
-h3=. "Next: regula._bind_":http://wiki.github.com/vivin/regula/regulabind
-"Previous: @PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
+h3=. "Next: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
+"Previous: @PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch
