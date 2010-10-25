@@ -14,7 +14,7 @@ h3. Validation API
 
 h3. Enums
 
-    * "*regula.ConstraintType*":http://github.com/vivin/regula/wiki/regula.ConstraintType – An enum (kind of) for constraint types.
+    * "*regula.Constraint*":http://github.com/vivin/regula/wiki/regula.Constraint – An enum (kind of) for constraint types.
 
 h3=. "Next: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
 "Previous: @PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch
