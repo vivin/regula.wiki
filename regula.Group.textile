@@ -7,4 +7,4 @@ h2. Available types:
 
 *Note*: Whenever you bind an element to a group either through HTML or programmatically, @Group@ is updated to contain your new group. Therefore, if you added a constraint to a group called @MyGroup@, you can do @regula.Group.MyGroup@.
 
-h3=. "Previous: regula.Constraint":http://wiki.github.com/vivin/regula/regulaconstraint
+h3=. "Previous: regula.Constraint":http://github.com/vivin/regula/wiki/regula.constraint
