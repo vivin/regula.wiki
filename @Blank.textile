@@ -20,21 +20,25 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <input id = "nothing"
+```html
+<input id = "nothing"
        name = "nothing"
        type = "text"
        class = "regula-validation"
        data-constraints = '@Blank' />
+```
 
 h3. Usage with optional parameters:
 
-bc. <input id = "nothing"
+```html
+<input id = "nothing"
        name = "nothing"
        type = "text"
        class = "regula-validation"
        data-constraints = '@Blank(label="nothing", 
                                   message="Don't write anything in {label}!"
                                   groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+```
 
-h3=. "Next: @Pattern":http://wiki.github.com/vivin/regula/pattern
-"Previous: @NotBlank":http://wiki.github.com/vivin/regula/notblank
+h3=. "Next: @Pattern":http://github.com/vivin/regula/wiki/@Pattern
+"Previous: @NotBlank":http://github.com/vivin/regula/wiki/@Notblank
