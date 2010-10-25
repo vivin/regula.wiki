@@ -23,15 +23,19 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <input id = "age"
+```html
+<input id = "age"
        name = "age"
        type = "text"
        class = "regula-validation"
        data-constraints = '@Max(value=17)' />
+```
+
 
 h3. Usage with optional parameters:
 
-bc. <input id = "age"
+```html
+<input id = "age"
        name = "age"
        type = "text"
        class = "regula-validation"
@@ -39,6 +43,7 @@ bc. <input id = "age"
                                 label="age", 
                                 message="Your {label} needs to be lesser than or equal to {max}", 
                                 groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+```
 
-h3=. "Next: @Min":http://wiki.github.com/vivin/regula/min
-"Previous: @Selected":http://wiki.github.com/vivin/regula/selected
+h3=. "Next: @Min":http://github.com/vivin/regula/wiki/min
+"Previous: @Selected":http://github.com/vivin/regula/wiki/selected
