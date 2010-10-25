@@ -20,21 +20,25 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <input id = "score"
+```html
+<input id = "score"
        name = "score"
        type = "text"
        class = "regula-validation"
        data-constraints = '@IsNumeric' />
+```
 
 h3. Usage with optional parameters:
 
-bc. <input id = "score"
+```html
+<input id = "score"
        name = "score"
        type = "text"
        class = "regula-validation"
        data-constraints = '@IsNumeric(label="Score", 
                                       message="{label} needs to be a number!"
                                       groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+```
 
-h3=. "Next: @IsAlphaNumeric":http://wiki.github.com/vivin/regula/isalphanumeric
-"Previous: @IsAlpha":http://wiki.github.com/vivin/regula/isalpha
+h3=. "Next: @IsAlphaNumeric":http://github.com/vivin/regula/wiki/@IsAlphaNumeric
+"Previous: @IsAlpha":http://github.com/vivin/regula/wiki/@IsAlpha
