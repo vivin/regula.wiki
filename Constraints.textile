@@ -19,28 +19,28 @@ Regula comes with fourteen default constraints, out of which two are form-specif
 
 h3. Input-element-specific constraints
 
-    * "*@Required*":http://github.com/vivin/regula/@Required – Enforces the constraint a form element is required (must be checked, selected, or contain a value).
-    * "*@Checked*":http://github.com/vivin/regula/@Checked – Enforces the constraint that a checkbox or a radio button must be checked.
-    * "*@Selected*":http://github.com/vivin/regula/@Selected – Enforces the constraint that a select box must be selected. 
-    * "*@Max*":http://github.com/vivin/regula/@Max – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
-    * "*@Min*":http://github.com/vivin/regula/@Min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
-    * "*@Range*":http://github.com/vivin/regula/@Range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
-    * "*@Between*":http://github.com/vivin/regula/@Between – See "*@Range*":http://github.com/vivin/regula/@Range
-    * "*@NotBlank*":http://github.com/vivin/regula/@NotBlank – Enforces the constraint that a field cannot be blank.
-    * "*@NotEmpty*":http://github.com/vivin/regula/@NotEmpty – See "*@NotBlank*":http://github.com/vivin/regula/@NotBlank
-    * "*@Blank*":http://github.com/vivin/regula/@Blank – Enforces the constraint that a field must be blank.
-    * "*@Empty*":http://github.com/vivin/regula/@Empty – See "*@Blank*":http://github.com/vivin/regula/@Blank
-    * "*@Pattern*":http://github.com/vivin/regula/@Pattern – Enforces the constraint that a field must match the specified pattern.
-    * "*@Matches*":http://github.com/vivin/regula/@Matches – See "*@Pattern*":http://github.com/vivin/regula/@Pattern
-    * "*@Email*":http://github.com/vivin/regula/@Email – Enforces the constraint that the field must contain a valid email.
-    * "*@IsAlpha*":http://github.com/vivin/regula/@IsAlpha – Enforces the constraint that the field can only contain letters.
-    * "*@IsNumeric*":http://github.com/vivin/regula/@IsNumeric – Enforces the constraint that the field can only contain numbers.
-    * "*@IsAlphaNumeric*":http://github.com/vivin/regula/@IsAlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
+    * "*@Required*":http://github.com/vivin/regula/wiki/@Required – Enforces the constraint a form element is required (must be checked, selected, or contain a value).
+    * "*@Checked*":http://github.com/vivin/regula/wiki/@Checked – Enforces the constraint that a checkbox or a radio button must be checked.
+    * "*@Selected*":http://github.com/vivin/regula/wiki/@Selected – Enforces the constraint that a select box must be selected. 
+    * "*@Max*":http://github.com/vivin/regula/wiki/@Max – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
+    * "*@Min*":http://github.com/vivin/regula/wiki/@Min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
+    * "*@Range*":http://github.com/vivin/regula/wiki/@Range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
+    * "*@Between*":http://github.com/vivin/regula/wiki/@Between – See "*@Range*":http://github.com/vivin/regula/wiki/@Range
+    * "*@NotBlank*":http://github.com/vivin/regula/wiki/@NotBlank – Enforces the constraint that a field cannot be blank.
+    * "*@NotEmpty*":http://github.com/vivin/regula/wiki/@NotEmpty – See "*@NotBlank*":http://github.com/vivin/regula/wiki/@NotBlank
+    * "*@Blank*":http://github.com/vivin/regula/wiki/@Blank – Enforces the constraint that a field must be blank.
+    * "*@Empty*":http://github.com/vivin/regula/wiki/@Empty – See "*@Blank*":http://github.com/vivin/regula/wiki/@Blank
+    * "*@Pattern*":http://github.com/vivin/regula/wiki/@Pattern – Enforces the constraint that a field must match the specified pattern.
+    * "*@Matches*":http://github.com/vivin/regula/wiki/@Matches – See "*@Pattern*":http://github.com/vivin/regula/wiki/@Pattern
+    * "*@Email*":http://github.com/vivin/regula/wiki/@Email – Enforces the constraint that the field must contain a valid email.
+    * "*@IsAlpha*":http://github.com/vivin/regula/wiki/@IsAlpha – Enforces the constraint that the field can only contain letters.
+    * "*@IsNumeric*":http://github.com/vivin/regula/wiki/@IsNumeric – Enforces the constraint that the field can only contain numbers.
+    * "*@IsAlphaNumeric*":http://github.com/vivin/regula/wiki/@IsAlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
 
 h3. Form-specific constraints
 
-    * "*@CompletelyFilled*":http://github.com/vivin/regula/@CompletelyFilled – Enforces the form-specific constraint that all fields in the form must be filled.
-    * "*@PasswordsMatch*":http://github.com/vivin/regula/@PasswordsMatch – Enforces the constraint that the values of the password fields must match.
+    * "*@CompletelyFilled*":http://github.com/vivin/regula/wiki/@CompletelyFilled – Enforces the form-specific constraint that all fields in the form must be filled.
+    * "*@PasswordsMatch*":http://github.com/vivin/regula/wiki/@PasswordsMatch – Enforces the constraint that the values of the password fields must match.
 
-h3=. "Next: @Required":http://github.com/vivin/regula/@Required
-"Previous: Home":http://github.com/vivin/regula/Home
+h3=. "Next: @Required":http://github.com/vivin/regula/wiki/@Required
+"Previous: Home":http://github.com/vivin/regula/wiki/Home
