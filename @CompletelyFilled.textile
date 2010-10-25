@@ -20,7 +20,8 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <form id = "myForm"
+```html
+<form id = "myForm"
       name = "myForm"
       class = "regula-validation"
       ...
@@ -28,10 +29,12 @@ bc. <form id = "myForm"
 ...
 ...
 </form>
+```
 
 h3. Usage with optional parameters:
 
-bc. <form id = "myForm"
+```html
+<form id = "myForm"
       name = "myForm"
       class = "regula-validation"
       ...
@@ -41,6 +44,7 @@ bc. <form id = "myForm"
 ...
 ...
 </form>
+```
 
-h3=. "Next: @PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
-"Previous: @IsAlphaNumeric":http://wiki.github.com/vivin/regula/isalphanumeric
+h3=. "Next: @PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch
+"Previous: @IsAlphaNumeric":http://github.com/vivin/regula/wiki/@IsAlphaNumeric
