@@ -16,13 +16,13 @@ table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
 |=.@name@|=.*String*|=._yes_|The name of the constraint. Valid constraint-names can contain letters, numbers, underscores, and cannot start with a number|
 {background:#efefef}.|=.@formSpecific@|=.*boolean*|=._no_|A flag that specifies whether this constraint applies to a form or not. Defaults to @false@.|
-|=.@params@|=.*Array*|=._no_|An array that specifies the names of the parameters that this constraint accepts. For example, assuming that "@Range":http://wiki.github.com/vivin/regula/range was a custom constraint, the @params@ parameter would be set to @["max", "min"]@|
+|=.@params@|=.*Array*|=._no_|An array that specifies the names of the parameters that this constraint accepts. For example, assuming that "@Range":http://github.com/vivin/regula/wiki/@Range was a custom constraint, the @params@ parameter would be set to @["max", "min"]@|
 {background:#efefef}.|=.@defaultMessage@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be {param1}@. Defaults to an empty string, although this is probably not what you want.|
 |=.@validator@|=.*Function*|=._yes_|A function that serves as the validator for this constraint. It has to be of the form:
 <pre>function(params) {
   ...code...  
 }</pre>
-The @params@ argument to the validator is an associative array that will contain the values assigned to the constraint in markup. For example, assuming "@Range":http://wiki.github.com/vivin/regula/range was a custom constraint, and it was used as @@Range(min=5, max=10)@ in your markup, @params["min"]@ would contain 5 and @params["max"]@ would contain 10. You can also assume that @this@ in the context of the validator will refer to the element to which the constraint is bound. Another important thing is the return value of the validator. If the validator is for a form-specific constraint, then the validator must return an array of elements that failed the constraint. If no elements failed the constraint, then an empty array can be returned. If the validator is for an input element, then a boolean return value will suffice.|
+The @params@ argument to the validator is an associative array that will contain the values assigned to the constraint in markup. For example, assuming "@Range":http://github.com/vivin/regula/wiki/@Range was a custom constraint, and it was used as @@Range(min=5, max=10)@ in your markup, @params["min"]@ would contain 5 and @params["max"]@ would contain 10. You can also assume that @this@ in the context of the validator will refer to the element to which the constraint is bound. Another important thing is the return value of the validator. If the validator is for a form-specific constraint, then the validator must return an array of elements that failed the constraint. If no elements failed the constraint, then an empty array can be returned. If the validator is for an input element, then a boolean return value will suffice.|
 
 h2. Return Values
 
@@ -38,27 +38,32 @@ h3. A constraint that accepts no parameters
 
 h4. Javascript:
 
-bc.     regula.custom({
+```js
+     regula.custom({
         name: "MustBe42",
-        defaultMessage: "The answer must be equal to \"42\"",
+        defaultMessage: "The answer must be equal to 42",
         validator: function() {
            return this.value == 42;
         }
     });
+```
 
 h4. HTML:
 
-bc. <input id = "theAnswerToLifeTheUniverseAndEverything" 
+```html
+<input id = "theAnswerToLifeTheUniverseAndEverything" 
        name = "theAnswerToLifeTheUniverseAndEverything" 
        value = ""
        class = "regula-validation"
        data-constraints = "@MustBe42" />
+```
 
 h3. A constraint that accepts parameters
 
 h4. Javascript:
 
-bc.     regula.custom({
+```js
+     regula.custom({
         name: "DivisibleBy",
         defaultMessage: "{label} must be divisible by {divisor}",
         params: ["divisor"],
@@ -67,14 +72,17 @@ bc.     regula.custom({
            return (this.value % divisor) == 0;
         }
     });
+```
 
 h4. HTML:
 
-bc. <input id = "number" 
+```html
+<input id = "number" 
        name = "number" 
        value = ""
        class = "regula-validation"
        data-constraints = "@DivisibleBy(divisor=3, label='The Number')" />
+```
 
 h3. A form-specific constraint
 
@@ -82,7 +90,8 @@ This is an example of a form-specific constraint. The example is essentially an 
 
 h4. Javascript:
 
-bc..     regula.custom({
+```js
+     regula.custom({
         name: "PasswordsMatch",
         formSpecific: true,
         defaultMessage: "Passwords do not match!",
@@ -100,10 +109,12 @@ bc..     regula.custom({
            return failingElements;
         }
     });
+```
 
 h4. HTML:
 
-bc. <form id = "myForm"
+```html
+<form id = "myForm"
       name = "myForm"
       class = "regula-validation"
       ...
@@ -115,6 +126,7 @@ bc. <form id = "myForm"
 ...
 ...
 </form>
+```
 
-h3=. "Next: regula._override_":http://wiki.github.com/vivin/regula/regulaoverride
-"Previous: regula._bind_":http://wiki.github.com/vivin/regula/regulabind
+h3=. "Next: regula._override_":http://github.com/vivin/regula/wiki/regula.override
+"Previous: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
