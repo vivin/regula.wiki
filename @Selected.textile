@@ -20,7 +20,8 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <select id = "mySelect"
+```html
+<select id = "mySelect"
        name = "mySelect"
        class = "regula-validation"
        data-constraints = '@Selected'>
@@ -29,10 +30,12 @@ bc. <select id = "mySelect"
    <option value = "2">Orange</option>
    <option value = "3">Banana</option>
 </select>
+```
 
 h3. Usage with optional parameters:
 
-bc. <select id = "mySelect"
+```html
+<select id = "mySelect"
        name = "mySelect"
        class = "regula-validation"
        data-constraints = '@Selected(label="fruit", 
@@ -43,6 +46,7 @@ bc. <select id = "mySelect"
    <option value = "2">Orange</option>
    <option value = "3">Banana</option>
 </select>
+```
 
-h3=. "Next: @Max":http://wiki.github.com/vivin/regula/max
-"Previous: @Checked":http://wiki.github.com/vivin/regula/checked
+h3=. "Next: @Max":http://github.com/vivin/wiki/regula/@Max
+"Previous: @Checked":http://github.com/vivin/wiki/regula/@Checked
