@@ -20,21 +20,25 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <input id = "trackingNumber"
+```html
+<input id = "trackingNumber"
        name = "trackingNumber"
        type = "text"
        class = "regula-validation"
        data-constraints = '@IsAlphaNumeric' />
+```
 
 h3. Usage with optional parameters:
 
-bc. <input id = "trackingNumber"
+```html
+<input id = "trackingNumber"
        name = "trackingNumber"
        type = "text"
        class = "regula-validation"
        data-constraints = '@IsAlphaNumeric(label="Tracking Number", 
                                            message="{label} can only contain letters and/or numbers!",
                                            groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+```
 
-h3=. "Next: @CompletelyFilled":http://wiki.github.com/vivin/regula/completelyfilled
-"Previous: @IsNumeric":http://wiki.github.com/vivin/regula/isnumeric
+h3=. "Next: @CompletelyFilled":http://github.com/vivin/regula/wiki/@CompletelyFilled
+"Previous: @IsNumeric":http://github.com/vivin/regula/wiki/@IsNumeric
