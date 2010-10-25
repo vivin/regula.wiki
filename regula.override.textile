@@ -22,7 +22,7 @@ table{border:1px solid #bebebe}.
 <pre>function(params) {
   ...code...  
 }</pre>
-The @params@ argument to the validator is an associative array that will contain the values assigned to the constraint in markup. For example, assuming "@Range":http://wiki.github.com/vivin/regula/range was a custom constraint, and it was used as @@Range(min=5, max=10)@ in your markup, @params["min"]@ would contain 5 and @params["max"]@ would contain 10. You can also assume that @this@ in the context of the validator will refer to the element to which the constraint is bound. Another important thing is the return value of the validator. If the validator is for a form-specific constraint, then the validator must return an array of elements that failed the constraint. If no elements failed the constraint, then an empty array can be returned. If the validator is for an input element, then a boolean return value will suffice. *This parameter is ignored if you're trying to override a built-in constraint.*|
+The @params@ argument to the validator is an associative array that will contain the values assigned to the constraint in markup. For example, assuming "@Range":http://github.com/vivin/regula/wiki/@Range was a custom constraint, and it was used as @@Range(min=5, max=10)@ in your markup, @params["min"]@ would contain 5 and @params["max"]@ would contain 10. You can also assume that @this@ in the context of the validator will refer to the element to which the constraint is bound. Another important thing is the return value of the validator. If the validator is for a form-specific constraint, then the validator must return an array of elements that failed the constraint. If no elements failed the constraint, then an empty array can be returned. If the validator is for an input element, then a boolean return value will suffice. *This parameter is ignored if you're trying to override a built-in constraint.*|
 
 h2. Return Values
 
@@ -34,16 +34,19 @@ h2. Exceptions
 
 h2. Examples
 
-h3. Overriding @defaultMessage@ property for the @MustBe42@ constraint described in "regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
+h3. Overriding @defaultMessage@ property for the @MustBe42@ constraint described in "regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
 
-bc.     regula.override({
+```js
+     regula.override({
         name: "MustBe42",
         defaultMessage: "That is not the answer to life, the universe, and everything"
     });
+```
 
-h3. A contrived example where we are overriding the @validator@ property for the @DivisibleBy@ constraint described in "regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
+h3. A contrived example where we are overriding the @validator@ property for the @DivisibleBy@ constraint described in "regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
 
-bc.     regula.override({
+```js
+     regula.override({
         name: "DivisibleBy",
         validator: function(params) {
            var divisor = params["divisor"];
@@ -51,6 +54,7 @@ bc.     regula.override({
            return (inputElement.value % divisor) == 0;
         }
     });
+```
 
 h3. Overriding the @defaultMessage@ property for  "@PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch
 
@@ -59,5 +63,5 @@ bc.     regula.override({
         defaultMessage: "Your passwords do not match."
     });
 
-h3=. "Next: regula._validate_":http://wiki.github.com/vivin/regula/regulavalidate
-"Previous: regula._custom_":http://wiki.github.com/vivin/regula/regulacustom
+h3=. "Next: regula._validate_":http://github.com/vivin/regula/wiki/regula.validate
+"Previous: regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
