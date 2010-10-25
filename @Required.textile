@@ -20,21 +20,24 @@ h2. Examples
 
 h3. Basic usage:
 
-bc. <input id = "myRadio"
+```html
+<input id = "myRadio"
        name = "myRadio"
        class = "regula-validation"
        type = "radio"
        data-constraints = '@Required' />
+```
 
 h3. Usage with optional parameters:
 
-bc. <input id = "myTextbox"
+```html
+<input id = "myTextbox"
        name = "myTextbox"
        class = "regula-validation"
        type = "text"
        data-constraints = '@Required(label="The fantastic textbox", 
                                     message="{label} needs to be checked", 
                                     groups=[FirstGroup, SecondGroup, ThirdGroup]' />
-
-h3=. "Next: @Checked":http://wiki.github.com/vivin/regula/checked
-"Previous: Constraints":http://wiki.github.com/vivin/regula/constraints
+```
+h3=. "Next: @Checked":http://github.com/vivin/regula/wiki/@Checked
+"Previous: Constraints":http://github.com/vivin/regula/wiki/@constraints
