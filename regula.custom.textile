@@ -86,7 +86,7 @@ h4. HTML:
 
 h3. A form-specific constraint
 
-This is an example of a form-specific constraint. The example is essentially an implementation of "@PasswordsMatch":http://wiki.github.com/vivin/regula/passwordsmatch, simply for demonstration purposes. Actually running this code will result in an error because @@PasswordsMatch@ is a default constraint.
+This is an example of a form-specific constraint. The example is essentially an implementation of "@PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch, simply for demonstration purposes. Actually running this code will result in an error because @@PasswordsMatch@ is a default constraint.
 
 h4. Javascript:
 
