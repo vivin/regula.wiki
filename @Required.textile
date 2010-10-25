@@ -39,5 +39,6 @@ h3. Usage with optional parameters:
                                     message="{label} needs to be checked", 
                                     groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 ```
+
 h3=. "Next: @Checked":http://github.com/vivin/regula/wiki/@Checked
 "Previous: Constraints":http://github.com/vivin/regula/wiki/@constraints
