@@ -6,16 +6,19 @@ Regula is an annotation-based form-validation framework that aims to make form-v
 
 Before talking about the constraints themselves, it will be helpful to see them in action. Using Regula is very simple. You can create your form as your normally would, but this time you add constraints on fields that require them:
 
-bc. <input id = "myInput"
+```html
+<input id = "myInput"
        name = "myInput"
        type = "text"
        class = "regula-validation"
        data-constraints = '@NotEmpty @IsNumeric @Between(min=1, max=5)' />
+```
 
 This snippet of code defines a text-box that cannot be empty and that can only contain numeric values between 1 and 5 (both inclusive). Of course, simply adding the constraints is not enough. You actually have to start the validation and inspect the results. That is easily done in the following manner (example uses jQuery):
 
-bc.. jQuery(document).ready(function() {
-    // must call regula.binnd() first. The best place would be in an
+```javascript
+jQuery(document).ready(function() {
+    // must call regula.bind() first. The best place would be in an
     // onload handler. This function looks for elements with
     // a class name of "regula-validation" and binds the
     // appropriate constraints to the elements
@@ -32,6 +35,7 @@ bc.. jQuery(document).ready(function() {
         }
     });
 });
+```
 
 p. Don't worry too much about the @validationResults@ array or the @validationResult@ object. That will be covered later. The above example simply demonstrates the use of the validation framework.
 
