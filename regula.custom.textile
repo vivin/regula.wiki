@@ -128,5 +128,5 @@ h4. HTML:
 </form>
 ```
 
-h3=. "Next: regula._override_":http://github.com/vivin/regula/wiki/regula.override
+h3=. "Next: regula._compound_":http://github.com/vivin/regula/wiki/regula.compound
 "Previous: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
