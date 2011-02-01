@@ -23,6 +23,16 @@ table{border:1px solid #bebebe}.
   ...code...  
 }</pre>
 The @params@ argument to the validator is an associative array that will contain the values assigned to the constraint in markup. For example, assuming "@Range":http://github.com/vivin/regula/wiki/@Range was a custom constraint, and it was used as @@Range(min=5, max=10)@ in your markup, @params["min"]@ would contain 5 and @params["max"]@ would contain 10. You can also assume that @this@ in the context of the validator will refer to the element to which the constraint is bound. Another important thing is the return value of the validator. If the validator is for a form-specific constraint, then the validator must return an array of elements that failed the constraint. If no elements failed the constraint, then an empty array can be returned. If the validator is for an input element, then a boolean return value will suffice. *This parameter is ignored if you're trying to override a built-in constraint.*|
+{background:#efefef}.|=.@constraints@|=.*Array*|=._no_|An array of composing-constraint definitions. Refer to the following table for more information.|
+
+The @constraints@ attribute in the options provided to @regula.compound@ is an array of composing-constraint definitions. These are object literals with the following attributes:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@constraintType@|=."*Constraint*":http://github.com/vivin/regula/regula,constraint|=._yes_|The type of the constraint that you want to add to the compound constraint.|
+|=.@params@|=.*Map*|=._no_|A map, or associative array of parameters that you want to pass to this constraint. For example @{max: 5, min:10, message: "Needs to be between {max} and {min}", groups=[regula.Group.FirstGroup, regula.Group.SecondGroup, "NewGroup"]}@. Pay special attention to the @groups@ parameter. If you are specifying groups, you need to pass them as an array. Each element can either be a "*Group*":http://wiki.github.com/vivin/regula/regulagroup, or a *String* if you are specifying a new group.|
+
+**Note**: As mentioned before, parameters defined in the compound constraint take precedence over other parameters. Parameters defined in the parent constraint, are merged down into the composing constraints. This means that if there are any similarly named parameters, *their values are overridden*.
 
 h2. Return Values
 
@@ -31,6 +41,8 @@ h2. Return Values
 h2. Exceptions
 
 @override@ will throw an exception if it encountered any errors while trying to override a constraint. This includes parameters of improper type or if you're trying to override a constraint that does not exist.
+
+@override@ will also throw an exception if a circular composition is created while overriding a compound constraint.
 
 h2. Examples
 
