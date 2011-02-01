@@ -1,0 +1,150 @@
+h2. Overview (THIS PAGE IS NOT DONE YET!!!)
+
+@regula.compound@ lets you create a compound constraint, which you can then use in your markup. A compound constraint is one that is composed of other constraints (one or more of which can also be a compound constraint). @regula.compound@ must be called before "regula._bind_":http://wiki.github.com/vivin/regula/regulabind, otherwise @bind@ will not know that compound constraint has been defined, and will throw an exception when it encounters that compound constraint in the markup.
+
+h2. Syntax
+
+Syntax for @regula.compound@ is:
+
+bc. regula.compound(options);
+
+h2. Parameters
+
+@compound@ expects options in the form of an object literal. The attributes of the object literal are treated as parameters:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@name@|=.*String*|=._yes_|The name of the constraint. Valid constraint-names can contain letters, numbers, underscores, and cannot start with a number|
+{background:#efefef}.|=.@formSpecific@|=.*boolean*|=._no_|A flag that specifies whether this constraint applies to a form or not. Defaults to @false@.|
+|=.@params@|=.*Array*|=._no_|An array that specifies the names of the parameters that this constraint accepts. For example, assuming that "@Range":http://github.com/vivin/regula/wiki/@Range was a custom constraint, the @params@ parameter would be set to @["max", "min"]@. Please note that the parameter values defined here take precedence. During validation, the values of these parameters will override the values of similarly named parameters in any composing constraints.|
+{background:#efefef}.|=.@defaultMessage@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be {param1}@. Defaults to an empty string, although this is probably not what you want.|
+|=.@reportAsSingleViolation@|=.*boolean*|=._no_|A flag that specifies whether to report a violation of this constraint as a single violation. If this flag is set to false, the constraint violation will not contain a list of composing constraint-violations. See "regula._validate_":http://wiki.github.com/vivin/regula/regulavalidate for more details.|
+{background:#efefef}.|=.@constraints@|=.*Array*|=._yes_|An array of composing-constraint definitions. Refer to the following table for more information.|
+
+The @constraints@ attribute in the options provided to @regula.compound@ is an array of composing-constraint definitions. These are object literals with the following attributes:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@constraintType@|=."*Constraint*":http://github.com/vivin/regula/regula,constraint|=._yes_|The type of the constraint that you want to add to the compound constraint.|
+|=.@params@|=.*Map*|=._no_|A map, or associative array of parameters that you want to pass to this constraint. For example @{max: 5, min:10, message: "Needs to be between {max} and {min}", groups=[regula.Group.FirstGroup, regula.Group.SecondGroup, "NewGroup"]}@. Pay special attention to the @groups@ parameter. If you are specifying groups, you need to pass them as an array. Each element can either be a "*Group*":http://wiki.github.com/vivin/regula/regulagroup, or a *String* if you are specifying a new group.|
+
+h2. Return Values
+
+%{font-size:12pt}_None_%
+
+h2. Exceptions
+
+@compound@ will throw an exception if it encountered any errors during the creation of the compound constraint. This includes missing parameters and parameters of improper type. @compound@ will also throw an exception if you're trying to use a constraint name that has already been defined.
+
+h2. Examples
+
+h3. A simple compound constraint
+
+h4. Javascript:
+
+```js
+     regula.compound({
+        name: "SimpleCompoundConstraint",
+        constraints: [
+           {constraintType: regula.Constraint.IsNumeric},
+           {constraintType: regula.Constraint.NotEmpty}
+        ]
+     });
+```
+
+h4. HTML:
+
+```html
+<input id = "myTextField" 
+       name = "myTextField" 
+       value = ""
+       class = "regula-validation"
+       data-constraints = "@SimpleCompoundConstraint" />
+```
+
+h3. A compound constraint that uses composing-constraints that require parameters
+
+h4. Javascript:
+
+```js
+     regula.compound({
+        name: "AnotherCompoundConstraint",
+        constraints: [
+           {constraintType: regula.Constraint.NotEmpty},
+           {constraintType: regula.Constraint.Range,
+            params: {min: 2, max: 15}
+           }
+        ]
+     });
+```
+
+```html
+<input id = "myTextField" 
+       name = "myTextField" 
+       value = ""
+       class = "regula-validation"
+       data-constraints = "@AnotherCompoundConstraint" />
+```
+
+h3. A compound constraint with parameters
+
+h4. Javascript:
+
+```js
+     regula.compound({
+        name: "AnotherCompoundConstraint",
+        constraints: [
+           {constraintType: regula.Constraint.NotEmpty},
+           {constraintType: regula.Constraint.Range,
+            params: {min: 2, max: 15}
+           }
+        ]
+     });
+```
+
+h3. A form-specific constraint
+
+This is an example of a form-specific constraint. The example is essentially an implementation of "@PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch, simply for demonstration purposes. Actually running this code will result in an error because @@PasswordsMatch@ is a default constraint.
+
+h4. Javascript:
+
+```js
+     regula.custom({
+        name: "PasswordsMatch",
+        formSpecific: true,
+        defaultMessage: "Passwords do not match!",
+        params: ["field1", "field2"],
+        validator: function(params) {
+           var failingElements = [];
+
+           var passwordField1 = document.getElementById(params["field1"]);
+           var passwordField2 = document.getElementById(params["field2"]);
+
+           if(passwordField1.value != passwordField2.value) {
+               failingElements = [passwordField1, passwordField2];
+           }
+
+           return failingElements;
+        }
+    });
+```
+
+h4. HTML:
+
+```html
+<form id = "myForm"
+      name = "myForm"
+      class = "regula-validation"
+      ...
+      data-constraints = '@PasswordsMatch(field1="password", field2="confirmationPassword")'>
+...
+...
+   Enter a password: <input id = "password1" name = "password1" type = "password" />
+   Confirm your password: <input id = "password2" name = "password2" type = "password" />
+...
+...
+</form>
+```
+
+h3=. "Next: regula._override_":http://github.com/vivin/regula/wiki/regula.override
+"Previous: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
