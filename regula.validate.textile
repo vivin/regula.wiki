@@ -46,6 +46,7 @@ table{border:1px solid #bebebe}.
 {background:#efefef}.|=.@constraintParameters@|=.*Map*|A map where the key is the parameter name. The value of each key is the value assigned to the parameter name in markup or programmatic binding.|
 |=.@failingElements@|=.*Array*|Array of elements that failed the constraint. This array will only contain one element if the constraint that failed was not a form-specific constraint. Otherwise, the array can contain more than one element.|
 {background:#efefef}.|=.@message@|=.*String*|The error message from the constraint. This is what you probably want to display to the user.|
+|=.@composingConstraintViolations@|=.*Array*|An array of @ConstraintViolation@ object-literals. This is returned only if the constraint that failed is a compound constraint, and it had @reportAsSingleViolation@ set to @false@.|
 
 h2. Exceptions
 
