@@ -6,7 +6,7 @@ h3. Constraints API
 
     * "*regula._bind_*":http://github.com/vivin/regula/wiki/regula.bind – Binds constraints defined in HTML to the actual elements, or performs programmatic binding.
     * "*regula._custom_*":http://github.com/vivin/regula/wiki/regula.custom – Defines a custom constraint. 
-    * "*regula._compound_*":http://github.com/vivin/regula/wiki/regula.compoud – Provides the ability to define compound constraints.
+    * "*regula._compound_*":http://github.com/vivin/regula/wiki/regula.compound – Provides the ability to define compound constraints.
     * "*regula._override_*":http://github.com/vivin/regula/wiki/regula.override – Overrides an already-defined constraint.
 
 h3. Validation API
