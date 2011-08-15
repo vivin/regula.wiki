@@ -1,12 +1,12 @@
 h2. Overview
 
-@@Alpha@ (@@IsAlpha@ has been deprecated and will be removed in future versions) enforces the constraint that the value of an input field can only contain uppercase or lowercase letters.
+@@IsAlpha@ enforces the constraint that the value of an input field can only contain uppercase or lowercase letters.
 
 h2. Syntax
 
-Syntax for @@Alpha@ is:
+Syntax for @@IsAlpha@ is:
 
-bc. @Alpha([label=label-text] , [message=message-text] , [groups=array-of-group-names])
+bc. @IsAlpha([label=label-text] , [message=message-text] , [groups=array-of-group-names])
 
 h2. Parameters
 
@@ -25,7 +25,7 @@ h3. Basic usage:
        name = "name"
        type = "text"
        class = "regula-validation"
-       data-constraints = '@Alpha' />
+       data-constraints = '@IsAlpha' />
 ```
 
 h3. Usage with optional parameters:
@@ -35,10 +35,10 @@ h3. Usage with optional parameters:
        name = "name"
        type = "text"
        class = "regula-validation"
-       data-constraints = '@Alpha(label="name", 
+       data-constraints = '@IsAlpha(label="name", 
                                     message="{label} can only contain letters",
                                     groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 ```
 
-h3=. "Next: @Numeric":http://github.com/vivin/regula/wiki/@Numeric
+h3=. "Next: @Numeric":http://github.com/vivin/regula/wiki/@IsNumeric
 "Previous: @Email":http://github.com/vivin/regula/wiki/@Email
