@@ -1,3 +1,5 @@
+h1. This annotation is scheduled for deprecation. In versions later than 1.2.2 this annotation will be replaced by the @@AlphaNumeric@ annotation.
+
 h2. Overview
 
 @@IsAlphaNumeric@ enforces the constraint that the value of an input field can only contain letters and/or numbers.
