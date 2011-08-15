@@ -1,4 +1,4 @@
-h1. This annotation is scheduled for deprecation. In versions later than 1.2.2 this annotation will be replaced by the @@AlphaNumeric@ annotation.
+*This annotation is scheduled for deprecation. In versions later than 1.2.2 this annotation will be replaced by the @@AlphaNumeric@ annotation.*
 
 h2. Overview
 
