@@ -42,5 +42,5 @@ h3. Usage with optional parameters:
                                      groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 ```
 
-h3=. "Next: @IsAlpha":http://github.com/vivin/regula/wiki/@IsAlpha
+h3=. "Next: @IsAlpha":http://github.com/vivin/regula/wiki/@Alpha
 "Previous: @Pattern":http://github.com/vivin/regula/wiki/@Pattern
