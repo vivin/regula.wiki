@@ -76,4 +76,4 @@ bc.     regula.override({
     });
 
 h3=. "Next: regula._validate_":http://github.com/vivin/regula/wiki/regula.validate
-"Previous: regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
+"Previous: regula._compound_":http://github.com/vivin/regula/wiki/regula.custom
