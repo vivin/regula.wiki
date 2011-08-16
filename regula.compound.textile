@@ -60,7 +60,6 @@ h4. HTML:
 <input id = "myTextField" 
        name = "myTextField" 
        value = ""
-       class = "regula-validation"
        data-constraints = "@SimpleCompoundConstraint" />
 ```
 
@@ -86,7 +85,6 @@ h4. HTML
 <input id = "myTextField" 
        name = "myTextField" 
        value = ""
-       class = "regula-validation"
        data-constraints = "@AnotherCompoundConstraint" />
 ```
 
@@ -112,7 +110,6 @@ h4. HTML
 <input id = "myTextField" 
        name = "myTextField" 
        value = ""
-       class = "regula-validation"
        data-constraints = "@OneMoreCompoundConstraint(min=5, max=10)" />
 ```
 
@@ -140,7 +137,6 @@ h4. HTML
 <input id = "myTextField" 
        name = "myTextField" 
        value = ""
-       class = "regula-validation"
        data-constraints = "@ConstraintToRuleThemAll(max=15)" />
 ```
 
