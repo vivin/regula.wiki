@@ -24,7 +24,6 @@ h3. Basic usage:
 <input id = "name"
        name = "name"
        type = "text"
-       class = "regula-validation"
        data-constraints = '@NotBlank' />
 ```
 
@@ -34,7 +33,6 @@ h3. Usage with optional parameters:
 <input id = "name"
        name = "name"
        type = "text"
-       class = "regula-validation"
        data-constraints = '@NotEmpty(label="Your name", 
                                      message="{label} cannot be blank"
                                      groups=[FirstGroup, SecondGroup, ThirdGroup]' />
