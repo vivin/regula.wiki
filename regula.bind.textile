@@ -1,6 +1,6 @@
 h2. Overview
 
-@regula.bind@ inspects the DOM for form or input elements that have the @regula-validate@ class. It then checks the @data-constraints@ attribute to see whether any constraints have been defined for this element. If constraints have been defined, @bind@ binds the defined constraints to the element. It is essential that @bind@ be called before any validation is performed. The ideal location for the call to @bind@ would be on page load.
+@regula.bind@ inspects the DOM for form or input elements that have the @data-constraints@ attribute. It then checks the @data-constraints@ attribute to see whether any constraints have been defined for this element. If constraints have been defined, @bind@ binds the defined constraints to the element. It is essential that @bind@ be called before any validation is performed. The ideal location for the call to @bind@ would be on page load.
 
 h2. Syntax
 
