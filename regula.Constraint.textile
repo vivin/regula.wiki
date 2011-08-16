@@ -6,18 +6,22 @@ h2. Available types:
 * *Required*
 * *Checked*
 * *Selected*
+* *Integer*
+* *Real*
 * *Max*
 * *Min*
 * *Range*
 * *Between*
+* *NotBlank*
 * *NotEmpty*
+* *Blank*
 * *Empty*
 * *Pattern*
 * *Matches*
 * *Email*
-* *IsAlpha*
-* *IsNumeric*
-* *IsAlphaNumeric*
+* *Alpha*
+* *Numeric*
+* *AlphaNumeric*
 * *CompletelyFilled*
 * *PasswordsMatch*
 
