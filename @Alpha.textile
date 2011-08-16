@@ -1,4 +1,4 @@
-*The @@IsAlpha@ annotation is scheduled for deprecation. As of versions later than 1.2.2 this annotation will be replaced by the @@Alpha@ annotation.*
+*The @@IsAlpha@ annotation is scheduled for deprecation. As of versions later than 1.2.2 this annotation has been replaced by the @@Alpha@ annotation.*
 
 h2. Overview
 
