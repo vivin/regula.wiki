@@ -10,8 +10,7 @@ Before talking about the constraints themselves, it will be helpful to see them 
 <input id = "myInput"
        name = "myInput"
        type = "text"
-       class = "regula-validation"
-       data-constraints = '@NotEmpty @IsNumeric @Between(min=1, max=5)' />
+       data-constraints = '@NotEmpty @Numeric @Between(min=1, max=5)' />
 ```
 
 This snippet of code defines a text-box that cannot be empty and that can only contain numeric values between 1 and 5 (both inclusive). Of course, simply adding the constraints is not enough. You actually have to start the validation and inspect the results. That is easily done in the following manner (example uses jQuery):
@@ -20,7 +19,7 @@ This snippet of code defines a text-box that cannot be empty and that can only c
 jQuery(document).ready(function() {
     // must call regula.bind() first. The best place would be in an
     // onload handler. This function looks for elements with
-    // a class name of "regula-validation" and binds the
+    // an attribute "data-constraints" and binds the
     // appropriate constraints to the elements
 
     regula.bind(); 
