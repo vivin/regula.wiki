@@ -45,4 +45,4 @@ h3. Usage with optional parameters:
 ```
 
 h3=. "Next: @PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch
-"Previous: @IsAlphaNumeric":http://github.com/vivin/regula/wiki/@IsAlphaNumeric
+"Previous: @AlphaNumeric":http://github.com/vivin/regula/wiki/@AlphaNumeric
