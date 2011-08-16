@@ -14,7 +14,7 @@ h2. Parameters
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
-|=.@value@|=.*Numeric*|=._yes_|A required parameter that specifies the maximum acceptable value of the field.|
+|=.@value@|=.*Integer*|=._yes_|A required parameter that specifies the maximum acceptable value of the field.|
 {background:#efefef}.|=.@label@|=.*String*|=._no_|An optional parameter that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.|
 |=.@message@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be less than or equal to {value}@.|
 {background:#efefef}.|=.@groups@|=.*Array*|=._no_|An array of group names that specifies the validation groups that this constraint belongs to.|
@@ -27,7 +27,6 @@ h3. Basic usage:
 <input id = "age"
        name = "age"
        type = "text"
-       class = "regula-validation"
        data-constraints = '@Max(value=17)' />
 ```
 
@@ -38,7 +37,6 @@ h3. Usage with optional parameters:
 <input id = "age"
        name = "age"
        type = "text"
-       class = "regula-validation"
        data-constraints = '@Max(value=17, 
                                 label="age", 
                                 message="Your {label} needs to be lesser than or equal to {max}", 
