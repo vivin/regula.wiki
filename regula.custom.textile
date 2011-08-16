@@ -54,7 +54,6 @@ h4. HTML:
 <input id = "theAnswerToLifeTheUniverseAndEverything" 
        name = "theAnswerToLifeTheUniverseAndEverything" 
        value = ""
-       class = "regula-validation"
        data-constraints = "@MustBe42" />
 ```
 
@@ -80,7 +79,6 @@ h4. HTML:
 <input id = "number" 
        name = "number" 
        value = ""
-       class = "regula-validation"
        data-constraints = "@DivisibleBy(divisor=3, label='The Number')" />
 ```
 
@@ -116,7 +114,6 @@ h4. HTML:
 ```html
 <form id = "myForm"
       name = "myForm"
-      class = "regula-validation"
       ...
       data-constraints = '@PasswordsMatch(field1="password", field2="confirmationPassword")'>
 ...
