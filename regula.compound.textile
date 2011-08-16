@@ -48,7 +48,7 @@ h4. Javascript:
      regula.compound({
         name: "SimpleCompoundConstraint",
         constraints: [
-           {constraintType: regula.Constraint.IsNumeric},
+           {constraintType: regula.Constraint.Numeric},
            {constraintType: regula.Constraint.NotEmpty}
         ]
      });
