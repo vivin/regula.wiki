@@ -2,7 +2,7 @@
 
 h2. Overview
 
-@@Numeric@ enforces the constraint that the value of an input field can only contain numbers (negative numbers included).
+@@Numeric@ enforces the constraint that the value of an input field can only contain numbers.
 
 h2. Syntax
 
