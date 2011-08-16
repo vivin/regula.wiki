@@ -39,4 +39,4 @@ h3. Usage with optional parameters:
 ```
 
 h3=. "Next: @Selected":http://github.com/vivin/regula/wiki/@Selected
-"Previous: @Checked":http://github.com/vivin/regula/wiki/@Checked
+"Previous: @Required":http://github.com/vivin/regula/wiki/@Required
