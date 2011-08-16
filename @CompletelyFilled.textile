@@ -23,7 +23,6 @@ h3. Basic usage:
 ```html
 <form id = "myForm"
       name = "myForm"
-      class = "regula-validation"
       ...
       data-constraints = '@CompletelyFilled'>
 ...
@@ -36,7 +35,6 @@ h3. Usage with optional parameters:
 ```html
 <form id = "myForm"
       name = "myForm"
-      class = "regula-validation"
       ...
       data-constraints = '@CompletelyFilled(label="Awesome form", 
                                             message="{label} needs to be completely filled!"
