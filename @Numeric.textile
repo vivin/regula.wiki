@@ -1,0 +1,44 @@
+*This @@IsNumeric@ annotation is scheduled for deprecation. In versions later than 1.2.2 this annotation has been replaced by the @@Numeric@ annotation. In addition, the behavior of @@Numeric@ has changed to support only non-negative numbers. A new constraint, @@Integer@, mimics the old behavior of @@IsNumeric@.*
+
+h2. Overview
+
+@@Numeric@ enforces the constraint that the value of an input field can only contain numbers (negative numbers included).
+
+h2. Syntax
+
+Syntax for @@Numeric@ is:
+
+bc. @Numeric([label=label-text] , [message=message-text] , [groups=array-of-group-names])
+
+h2. Parameters
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@label@|=.*String*|=._no_|An optional parameter that specifies the label for this input element. Labels are a way to provide friendly names to input elements. If the constraint fails to validate, the value in this field will be used in the default error message. If the constraint has a custom error message which contains @{labe}@, the value of this parameter will be substituted in the place of @{label}@.|
+{background:#efefef}.|=.@message@|=.*String*|=._no_|An optional parameter that specifies the error message to use when this constraint fails. The value for this field can contain interpolations of parameters used by the constraint . For example: @{label} needs to be {param1}@.|
+|=.@groups@|=.*Array*|=._no_|An array of group names that specifies the validation groups that this constraint belongs to.|
+
+h2. Examples
+
+h3. Basic usage:
+
+```html
+<input id = "score"
+       name = "score"
+       type = "text"
+       data-constraints = '@Numeric' />
+```
+
+h3. Usage with optional parameters:
+
+```html
+<input id = "score"
+       name = "score"
+       type = "text"
+       data-constraints = '@Numeric(label="Score", 
+                                      message="{label} needs to be a number!"
+                                      groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+```
+
+h3=. "Next: @AlphaNumeric":http://github.com/vivin/regula/wiki/@AlphaNumeric
+"Previous: @Alpha":http://github.com/vivin/regula/wiki/@Alpha
