@@ -22,6 +22,8 @@ h3. Input-element-specific constraints
     * "*@Required*":http://github.com/vivin/regula/wiki/@Required – Enforces the constraint a form element is required (must be checked, selected, or contain a value).
     * "*@Checked*":http://github.com/vivin/regula/wiki/@Checked – Enforces the constraint that a checkbox or a radio button must be checked.
     * "*@Selected*":http://github.com/vivin/regula/wiki/@Selected – Enforces the constraint that a select box must be selected. 
+    * "*@Integer*":http://github.com/vivin/regula/wiki/@Integer– Enforces the constraint that a field can only hold a positive or negative integer number.
+    * "*@Real*":http://github.com/vivin/regula/wiki/@Real– Enforces the constraint that a field can only hold a positive or negative real number.
     * "*@Max*":http://github.com/vivin/regula/wiki/@Max – Enforces the constraint that a field can only hold a number lesser than or equal to a certain value.
     * "*@Min*":http://github.com/vivin/regula/wiki/@Min – Enforces the constraint that a field can only hold a number that is greater than or equal to a certain value.
     * "*@Range*":http://github.com/vivin/regula/wiki/@Range – Enforces the constraint that a field can only hold a number that is between two values (both inclusive).
@@ -33,9 +35,9 @@ h3. Input-element-specific constraints
     * "*@Pattern*":http://github.com/vivin/regula/wiki/@Pattern – Enforces the constraint that a field must match the specified pattern.
     * "*@Matches*":http://github.com/vivin/regula/wiki/@Matches – See "*@Pattern*":http://github.com/vivin/regula/wiki/@Pattern
     * "*@Email*":http://github.com/vivin/regula/wiki/@Email – Enforces the constraint that the field must contain a valid email.
-    * "*@IsAlpha*":http://github.com/vivin/regula/wiki/@IsAlpha – Enforces the constraint that the field can only contain letters.
-    * "*@IsNumeric*":http://github.com/vivin/regula/wiki/@IsNumeric – Enforces the constraint that the field can only contain numbers.
-    * "*@IsAlphaNumeric*":http://github.com/vivin/regula/wiki/@IsAlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
+    * "*@Alpha*":http://github.com/vivin/regula/wiki/@Alpha – Enforces the constraint that the field can only contain letters.
+    * "*@Numeric*":http://github.com/vivin/regula/wiki/@Numeric – Enforces the constraint that the field can only contain numbers.
+    * "*@AlphaNumeric*":http://github.com/vivin/regula/wiki/@AlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
 
 h3. Form-specific constraints
 
