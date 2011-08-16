@@ -23,7 +23,6 @@ h3. Basic usage:
 ```html
 <input id = "myRadio"
        name = "myRadio"
-       class = "regula-validation"
        type = "radio"
        data-constraints = '@Required' />
 ```
@@ -33,7 +32,6 @@ h3. Usage with optional parameters:
 ```html
 <input id = "myTextbox"
        name = "myTextbox"
-       class = "regula-validation"
        type = "text"
        data-constraints = '@Required(label="The fantastic textbox", 
                                     message="{label} needs to be checked", 
