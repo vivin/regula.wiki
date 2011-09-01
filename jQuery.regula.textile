@@ -1,0 +1,153 @@
+h1. Regula: jQuery.Regula
+
+h2. Overview
+
+Regula includes an optional plugin for jQuery.  To use it, simply include the 'jquery.regula.js' file in addition to the Regula and jQuery libraries.
+
+h2. Usage
+
+Add the scripts:
+
+```html
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="regula.js"></script>
+<script type="text/javascript" src="jquery.regula.js"></script>
+```
+
+Call a regula method:
+
+```javascript
+//Call a regula method on the jQuery object
+$.regula('method', [options]);
+//call a regula method on a jQuery selection
+$(selector).regula('method', [options]);
+```
+
+Regula jQuery methods are chainable:
+
+```javascript
+//chaining without a selector
+$.regula('bind').regula('validate');
+//chaining with a selector
+$(selector).regula('bind').regula('validate'); 
+```
+
+
+h2. Basic Javascript Example
+
+Bind all input fields and validate them:
+
+```javascript
+$.regula('bind');
+var results = $.regula('validate');
+$.each(results, function(i, r)
+{
+  alert(r.message);
+});
+```
+
+
+
+
+h2. Functionality
+
+h3. General
+
+It is often useful to select only elements with data-constraints when working with Regula.
+
+```javascript
+var constrainedElements = $("[data-constraints]");
+```
+
+h3. Bind
+
+```javascript
+//bind all elements with constraints
+$.regula('bind'); 
+//bind all elements with constraints using options
+$.regula('bind', options); 
+//bind selected elements
+$(selector).regula('bind'); 
+//bind selected elements using options
+$(selector).regula('bind', options); 
+```
+
+* When binding a jQuery selection, omit the 'elementId' and 'elements' options.  The selection will automatically be supplied to the 'elements' option.
+
+h3. Validate
+
+```javascript
+//validate all bound elements
+$.regula('validate'); 
+//validate all bound elements using options
+$.regula('validate', options); 
+//validate selected elements
+$(selector).regula('validate'); 
+//validate selected elements using options
+$(selector).regula('validate', options); 
+```
+
+* When validating a jQuery selection, omit the 'elementId' and 'elements' options.  The selection will automatically be supplied to the 'elements' option.
+* The validate method is not chainable like other methods.  Once you call validate in a chain, the validation results are returned.
+* The validate method can only validate against constrained elements.  When calling validate on a jQuery selection, be sure the selection only contains constrained elements.  You can achieve this by filtering the selection by an existing 'data-constraints' attribute.
+
+h3. Custom
+
+```javascript
+//create a new custom constraint type
+$.regula('custom', options); 
+```
+
+h3. Compound
+
+```javascript
+//create a new custom constraint type based on existing constraints
+$.regula('compound', options); 
+```
+
+h3. Override
+
+```javascript
+//override an existing constraint type
+$.regula('override', options); 
+```
+
+
+h2. Example
+
+example.html
+
+``` html
+<html>
+  <head>
+    <script type="text/javascript" src="jquery.js"></script>
+    <script type="text/javascript" src="regula.js"></script>
+    <script type="text/javascript" src="example.js"></script>
+  </head>
+  <body>
+    <input type="text" data-constraints="@IsNumeric"></input>
+    <button id="validate">Validate</button>
+  </body>
+</html>
+```
+
+example.js
+
+``` javascript
+$(window).load(
+  function()
+  {
+    $("#validate").click(function()
+    {
+      $.regula('bind');
+      var results = $.regula('validate');
+      $.each(results, function(i, r)
+      {
+        alert(r.message);
+      });
+    });
+  });
+```
+
+
+h3=. "Home":http://github.com/vivin/regula/wiki/Home
