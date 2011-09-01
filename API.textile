@@ -1,3 +1,5 @@
+h3. Notice: Regula now includes an optional "jQuery plugin":http://github.com/vivin/regula/wiki/jQuery.regula
+
 h2. Overview
 
 The Regula API is very simple, yet powerful. It lets you bind constraints to their elements, define custom constraints, override (certain attributes of) already-defined constraints, and validates forms and input elements against their constraints. The Regula API can be divided into two parts. One part deals with constraints (binding, defining, and overriding) while the second part deals with validation.
