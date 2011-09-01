@@ -1,5 +1,7 @@
 h1. Regula: Javascript Form Validator
 
+h3. Notice: Regula now includes an optional "jQuery plugin":http://github.com/vivin/regula/wiki/jQuery.regula
+
 h2. Overview
 
 Regula is an annotation-based form-validation framework that aims to make form-validation flexible, easier, and more robust. Regula is also built to be easily extensible. Regula takes its inspiration from "Hibernate Bean Validation":http://www.hibernate.org/ annotations and uses HTML5 custom-attributes to accomplish validation. Validation in Regula centers around *constraints*. A constraint defines a set of rules that the value of an input element, or the input elements of a form, must abide by.
