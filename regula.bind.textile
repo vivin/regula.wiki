@@ -14,8 +14,11 @@ If you're providing options, @bind@ expects them in the form of an object litera
 
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
-|=.@element@|=."*element*":https://developer.mozilla.org/en/DOM/element|=._yes_|The element to which you want to bind the constraint(s).|
-{background:#efefef}.|=.@constraints@|=.*Array*|=._yes_|An array of object literals that define a constraint (see below for more details).|
+|=.@element@|=."*element*":https://developer.mozilla.org/en/DOM/element|=._* yes_|The element to which you want to bind the constraint(s).  Ignored if elements is provided.|
+{background:#efefef}.|=.@elements@|=.*Array*|=._* yes_|A list of elements to which you want to bind the constraint(s).|
+|=.@constraints@|=.*Array*|=._yes_|An array of object literals that define a constraint (see below for more details).|
+
+*Only one of 'element' or 'elements' is required.
 
 A constraint within the array of constraints is an object literal with the following properties:
 
