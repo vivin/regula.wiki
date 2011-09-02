@@ -15,16 +15,17 @@ h2. Parameters
 table{border:1px solid #bebebe}.
 {background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
 |=.@groups@|=.*Array*|=._no_|An array of "*Group*":http://github.com/vivin/regula/wiki/regula.group values.|
-{background:#efefef}.|=.@elementId@|=.*String*|=._no_|ID of the element against which you want to run validation.|
-|=.@constraintType@|=."*Constraint*":http://github.com/vivin/regula/wiki/regula.constraint|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
-{background:#efefef}.|=.@independent@|=.*boolean*|=._no_|A flag that specifies the behavior of validation. Defaults to @true@. This flag comes into play when an array of groups is provided. Validation runs through the groups provided in order. If @independent@ is @false@, validation will stop once it encounters a constraint violation in any group and _will not proceed to the next validation group_. The opposite takes place if @independent@ is @true@ (i.e., validation proceeds for all the groups provided regardless of constraint violations)|
+{background:#efefef}.|=.@elementId@|=.*String*|=._no_|ID of the element against which you want to run validation.  Ignored if the elements parameter is provided.|
+|=.@elements@|=.*Array*|=._no_|An array of DOM elements against which you want to run validation.|
+{background:#efefef}.|=.@constraintType@|=."*Constraint*":http://github.com/vivin/regula/wiki/regula.constraint|=._no_|The constraint against which you want to validate the specified element. The constraint should have been bound to the element in markup.|
+|=.@independent@|=.*boolean*|=._no_|A flag that specifies the behavior of validation. Defaults to @true@. This flag comes into play when an array of groups is provided. Validation runs through the groups provided in order. If @independent@ is @false@, validation will stop once it encounters a constraint violation in any group and _will not proceed to the next validation group_. The opposite takes place if @independent@ is @true@ (i.e., validation proceeds for all the groups provided regardless of constraint violations)|
 
 h3. Validation Behavior
 
 The following table describes the different kinds of validation behavior based on the combination of parameters sent (excluding @independent@):
 
 table{border:1px solid #bebebe}.
-{background:#efefef}.|_.groups|_.elementId|_.constraintType|_.behavior|
+{background:#efefef}.|_.groups|_.elementId/elements|_.constraintType|_.behavior|
 |=._not provided_|=._not provided_|=._not provided_|All bound constraints are validated. *Note*: A constraint is validated only _once_. That is, if a constraint belongs to multiple groups, it will only be validated the first time it is encountered and not for every group that it is in. Since every constraint automatically belongs to the *Default* group regardless of what other groups it may belong to, a call to @validate@ without any parameters will result in all constraints in the *Default* group being validated, and other groups will not be considered.|
 {background:#efefef}.|=._not provided_|=._not provided_|=._provided_|Validates any element that is bound to the constraint specified by @constraintType@. Groups don't end up being considered in this case either. Since every element belongs to the *Default* group, this combination of parameters results in any constraint of @constraintType@ in the *Default* group being validated.|
 |=._not provided_|=._provided_|=._not provided_|Validates all constraints bound to this particular element. Groups are not considered in this combination of constraints either, for reasons highlighted above.|
@@ -57,7 +58,7 @@ h2. Examples
 h3. Validating everything
 
 ```js
- var constraintViolations = regula.validate();
+var constraintViolations = regula.validate();
 var messages = "";
 
 for(var index in constraintViolations) {
