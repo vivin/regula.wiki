@@ -1,4 +1,4 @@
-h1. jQuery.regula Plugin
+h1. jQuery.regula
 
 h2. Overview
 
