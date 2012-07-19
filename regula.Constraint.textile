@@ -29,7 +29,7 @@ h2. Available types:
 * *CompletelyFilled*
 * *PasswordsMatch*
 
-*Note*: Whenever you add a custom constraint, @Constraint@ is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can do @regula.Constraint.MyCustomConstraint@.
+*Note*: Whenever you add a custom constraint, @Constraint@ is updated to contain your custom constraint. Therefore, if you had a custom constraint called @MyCustomConstraint@, you can then access it by doing @regula.Constraint.MyCustomConstraint@.
 
 h3=. "Next: regula.Group":http://github.com/vivin/regula/wiki/regula.group
 "Previous: regula.validate":http://github.com/vivin/regula/wiki/regula.validate
