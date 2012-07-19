@@ -93,5 +93,5 @@ regula.bind({
 });
 ```
 
-h3=. "Next: regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
+h3=. "Next: regula._unbind_":http://github.com/vivin/regula/wiki/regula.unbind
 "Previous: API":http://github.com/vivin/regula/wiki/api
