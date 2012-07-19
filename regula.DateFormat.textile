@@ -1,6 +1,6 @@
 h2. Overview
 
-@regula.DateFormat@ is similar to an enum, and provides a convenient way to refer to date formats instead of using a string literal.
+@regula.DateFormat@ is similar to an enum, and provides a safer way to refer to date formats instead of using a string literal.
 
 h2. Available types:
 * *DMY* - Represents a date format that has the date, followed by the month, followed by the year.
