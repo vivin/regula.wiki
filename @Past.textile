@@ -54,9 +54,6 @@ regula.bind({
      {constraintType: regula.Constraint.Past,
       params: {format: regula.DateFormat.MDY, message: "The date of birth must be in the past."}
      }
-     {constraintType: regula.Constraint.NotEmpty,
-      params: {message: "{label} cannot be empty", label: "age", groups: [regula.Group.SomeGroup, "NewGroup"]}
-     }
    ]
 });
 ```
