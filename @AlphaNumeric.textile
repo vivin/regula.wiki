@@ -40,5 +40,5 @@ h3. Usage with optional parameters:
                                            groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 ```
 
-h3=. "Next: @CompletelyFilled":http://github.com/vivin/regula/wiki/@CompletelyFilled
+h3=. "Next: @Digits":http://github.com/vivin/regula/wiki/@Digits
 "Previous: @Numeric":http://github.com/vivin/regula/wiki/@Numeric
