@@ -1,0 +1,88 @@
+h2. Overview
+
+@regula.unbind@ unbinds constraints from elements. Depending on the arguments provided to @regula.unbind@, you can either unbind _all_ bound constraints from _all_ bound elements, _all_ bound constraints from a list of elements, _all_ bound constraints from a single element, _specific_ constraint(s) from a list of elements, or _specific_ constraints(s) from a single element.
+
+h2. Syntax
+
+Syntax for @regula.unbind@ is:
+
+bc. regula.bind([options]);
+
+h2. Parameters
+
+If you're providing options, @bind@ expects them in the form of an object literal. The attributes of the object literal are treated as parameters:
+
+table{border:1px solid #bebebe}.
+{background:#efefef}.|_.Name|_.Type|_.Required|_.Description|
+|=.@elementId@|=.*String*|=._* yes_|The id of the element whose constraints you want to unbind.  Ignored if elements is provided.|
+{background:#efefef}.|=.@elements@|=.*Array*|=._* yes_|A list of elements to whose constraint(s) you want to unbind.|
+|=.@constraints@|=.*Array*|=._no_|An array of "*Constraint*":https://github.com/vivin/regula/wiki/regula.Constraint elements. If provided, @regula.unbind@ will attempt to unbind these specific constraints from the specified elements(s).|
+
+*Only one of 'elementId' or 'elements' is required.
+
+*Note:* When @regula.unbind()@ is called without any arguments, _all_ elements will have their bound constraints removed. 
+
+h2. Return Values
+
+%{font-size:12pt}_None_%
+
+h2. Exceptions
+
+@unbind@ will throw an exception if it encountered any errors during unbinding. This includes invalid argument types, or attempting to unbind constraints from an element that does not have any constraints bound to it.
+
+h2. Examples
+
+h3. Unbinding all constraints from all elements:
+
+```js
+regula.unbind();
+```
+
+
+h3. Unbinding all constraints from a single element:
+
+```js
+regula.unbind({
+    elementId: "myText"
+});
+```
+
+
+h3. Unbinding all constraints from a list of elements element (with jQuery):
+
+```js
+regula.unbind({
+    elements: [jQuery("myText0").get(0), jQuery("myText1").get(0)]
+});
+```
+
+h3. Unbinding all constraints from a list of elements element (without jQuery):
+
+```js
+regula.unbind({
+    elements: [document.getElementById("myText0"), document.getElementById("myText1")]
+});
+```
+
+
+h3. Unbinding specific constraints from an element:
+
+```js
+regula.unbind({
+    elementId: "myText",
+    constraints: [regula.Constraint.NotBlank, regula.Constraint.Max]
+});
+```
+
+
+h3. Unbinding specific constraints from a list of elements:
+
+```js
+regula.unbind({
+    elements: [document.getElementById("myText0"), document.getElementById("myText1")],
+    constraints: [regula.Constraint.NotBlank, regula.Constraint.Max]
+});
+```
+
+h3=. "Next: regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
+"Previous: API":http://github.com/vivin/regula/wiki/api
