@@ -52,10 +52,7 @@ regula.bind({
    element: document.getElementById("reservationDate"),
    constraints: [
      {constraintType: regula.Constraint.Future,
-      params: {format: regula.DateFormat.MDY, message: "The date of birth must be in the past."}
-     }
-     {constraintType: regula.Constraint.NotEmpty,
-      params: {message: "{label} cannot be empty", label: "age", groups: [regula.Group.SomeGroup, "NewGroup"]}
+      params: {format: regula.DateFormat.MDY, message: "The reservation date be in the future."}
      }
    ]
 });
