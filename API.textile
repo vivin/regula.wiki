@@ -7,6 +7,7 @@ The Regula API is very simple, yet powerful. It lets you bind constraints to the
 h3. Constraints API
 
     * "*regula._bind_*":http://github.com/vivin/regula/wiki/regula.bind – Binds constraints defined in HTML to the actual elements, or performs programmatic binding.
+    * "*regula._unbind_*":http://github.com/vivin/regula/wiki/regula.unbind – Unbinds all bound constraints (from all elements, or specific elements), or unbinds specific constraints from specific elements.
     * "*regula._custom_*":http://github.com/vivin/regula/wiki/regula.custom – Defines a custom constraint. 
     * "*regula._compound_*":http://github.com/vivin/regula/wiki/regula.compound – Provides the ability to define compound constraints.
     * "*regula._override_*":http://github.com/vivin/regula/wiki/regula.override – Overrides an already-defined constraint.
