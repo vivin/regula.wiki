@@ -22,6 +22,10 @@ h2. Available types:
 * *Alpha*
 * *Numeric*
 * *AlphaNumeric*
+* *Length*
+* *Digits*
+* *Past*
+* *Future*
 * *CompletelyFilled*
 * *PasswordsMatch*
 
