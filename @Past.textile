@@ -44,5 +44,22 @@ h3. Usage with optional parameters:
                                 groups=[FirstGroup, SecondGroup, ThirdGroup]' />
 ```
 
+
+h3. Programmatic binding (shows the usage of "*DateFormat*":https://github.com/vivin/regula/wiki/regula.DateFormat):
+
+```js
+regula.bind({
+   element: document.getElementById("dob"),
+   constraints: [
+     {constraintType: regula.Constraint.Past,
+      params: {format: regula.DateFormat.MDY, message: "The date of birth must be in the past."}
+     }
+     {constraintType: regula.Constraint.NotEmpty,
+      params: {message: "{label} cannot be empty", label: "age", groups: [regula.Group.SomeGroup, "NewGroup"]}
+     }
+   ]
+});
+```
+
 h3=. "Next: @Future":http://github.com/vivin/regula/wiki/@Future
 "Previous: @Digits":http://github.com/vivin/regula/wiki/@Digits
