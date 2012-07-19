@@ -85,7 +85,7 @@ regula.bind({
    constraints: [
      {constraintType: regula.Constraint.Min,
       params: {value: "18", message: "You must be at least {value} years old"}
-     }
+     },
      {constraintType: regula.Constraint.NotEmpty,
       params: {message: "{label} cannot be empty", label: "age", groups: [regula.Group.SomeGroup, "NewGroup"]}
      }
