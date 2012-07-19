@@ -21,9 +21,9 @@ h2. Examples
 h3. Basic usage:
 
 ```html
-<input id = "myRadio"
-       name = "myRadio"
-       type = "radio"
+<input id = "myCheckbox"
+       name = "myCheckbox"
+       type = "checkbox"
        data-constraints = '@Checked' />
 ```
 
