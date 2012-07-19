@@ -5,7 +5,7 @@ h2. Overview
 h2. Available types:
 * *Group*
 
-*Note*: Whenever you bind an element to a group either through HTML or programmatically, @Group@ is updated to contain your new group. Therefore, if you added a constraint to a group called @MyGroup@, you can do @regula.Group.MyGroup@.
+*Note*: Whenever you bind an element to a group either through HTML or programmatically, @Group@ is updated to contain your new group. Therefore, if you added a constraint to a group called @MyGroup@, you can now access the new group by doing @regula.Group.MyGroup@.
 
 h3=. "Next: regula.DateFormat":http://github.com/vivin/regula/wiki/regula.DateFormat
 "Previous: regula.Constraint":http://github.com/vivin/regula/wiki/regula.Constraint
