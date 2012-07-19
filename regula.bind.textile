@@ -49,7 +49,7 @@ G ~r~ = (G ~o~ ∪ G ~n~) - G ~n~
 
 So if the old set of groups was @["First", "Second", "Third"]@ and the new set of groups is @["Second", "Fourth", "Fifth"]@, the groups we need to remove are @["First", "Third"]@.
 
-*Note*: You cannot remove a constraint from the *Default* group. All defines constraint belong to this group by default.
+*Note*: You cannot remove a constraint from the *Default* group. All defined constraints belong to this group by default.
 
 h2. Return Values
 
