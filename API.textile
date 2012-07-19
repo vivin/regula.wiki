@@ -20,6 +20,8 @@ h3. Enums
 
     * "*regula.Constraint*":http://github.com/vivin/regula/wiki/regula.Constraint – An enum (kind of) for constraint types.
     * "*regula.Group*":http://github.com/vivin/regula/wiki/regula.Group – An enum (kind of) for constraint groups.
+    * "*regula.DateFormat*":http://github.com/vivin/regula/wiki/regula.DateFormat – An enum (kind of) for date formats.
+
 
 h3=. "Next: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
 "Previous: @PasswordsMatch":http://github.com/vivin/regula/wiki/@PasswordsMatch
