@@ -58,5 +58,5 @@ regula.bind({
 });
 ```
 
-h3=. "Next: @Future":http://github.com/vivin/regula/wiki/@Future
+h3=. "Next: @CompletelyFilled":http://github.com/vivin/regula/wiki/@CompletelyFilled
 "Previous: @Past":http://github.com/vivin/regula/wiki/@Past
