@@ -15,7 +15,7 @@ As can be seen, the constraints take named parameters. They also take three opti
 
 h2. Default Constraints
 
-Regula comes with fourteen default constraints, out of which two are form-specific constraints. Form-specific constraints only apply to forms (as a whole) while the other constraints apply to input elements.
+Regula comes with twenty default-constraints, out of which two are form-specific constraints. Form-specific constraints only apply to forms (as a whole) while the other constraints apply to input elements.
 
 h3. Input-element-specific constraints
 
@@ -38,6 +38,10 @@ h3. Input-element-specific constraints
     * "*@Alpha*":http://github.com/vivin/regula/wiki/@Alpha – Enforces the constraint that the field can only contain letters.
     * "*@Numeric*":http://github.com/vivin/regula/wiki/@Numeric – Enforces the constraint that the field can only contain numbers.
     * "*@AlphaNumeric*":http://github.com/vivin/regula/wiki/@AlphaNumeric – Enforces the constraint that the field can only contain letters and numbers.
+    * "*@Length*":http://github.com/vivin/regula/wiki/@Length – Enforces the constraint that the number of characters in the field must be between two specified values (a maximum and a minimum).
+    * "*@Digits*":http://github.com/vivin/regula/wiki/@Digits – Enforces the constraint that number of digits in the integer part of the value of the field can be up to a specified number of digits, and the number of digits in the fractional part of the value can be up to another specified number of digits.
+    * "*@Past*":http://github.com/vivin/regula/wiki/@Past – Enforces the constraint that the date value of the field must be in the past.
+    * "*@Future*":http://github.com/vivin/regula/wiki/@Future – Enforces the constraint that the date value of the field must be in the future.
 
 h3. Form-specific constraints
 
