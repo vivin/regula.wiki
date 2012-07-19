@@ -30,8 +30,8 @@ jQuery(document).ready(function() {
         // this function performs the actual validation
         var validationResults = regula.validate();
 
-        for(var index in validationResults) {
-             var validationResult = validationResults[index];
+        for(var i = 0; i < validationResults.length; i++) {
+             var validationResult = validationResults[i];
              alert(validationResult.message);
         }
     });
