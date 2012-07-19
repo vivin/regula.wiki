@@ -28,7 +28,7 @@ h3. Basic usage:
 <input id = "dob"
        name = "dob"
        type = "text"
-       data-constraints = '@Date(format="MDY")' />
+       data-constraints = '@Past(format="MDY")' />
 ```
 
 
@@ -38,7 +38,7 @@ h3. Usage with optional parameters:
 <input id = "dob"
        name = "dob"
        type = "text"
-       data-constraints = '@Date(format="MDY", 
+       data-constraints = '@Past(format="MDY", 
                                 label="date of birth", 
                                 message="The {label} needs to be in the past", 
                                 groups=[FirstGroup, SecondGroup, ThirdGroup]' />
