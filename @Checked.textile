@@ -1,6 +1,6 @@
 h2. Overview
 
-@@Checked@ enforces the constraint that a radio button or a checkbox must be checked. If the element in question is not checked, the constraint will fail.
+@@Checked@ enforces the constraint that a radio button, radio-button group, or a checkbox must be checked. If the element in question is not checked, the constraint will fail.
 
 h2. Syntax
 
@@ -26,6 +26,24 @@ h3. Basic usage:
        type = "radio"
        data-constraints = '@Checked' />
 ```
+
+h3. Basic usage with radio-button group:
+
+```html
+<input id = "myRadio0"
+       name = "myRadioGroup"
+       type = "radio"
+       data-constraints = '@Checked' /> One
+<input id = "myRadio01
+       name = "myRadioGroup"
+       type = "radio"
+       data-constraints = '@Checked' /> Two
+<input id = "myRadio2"
+       name = "myRadioGroup"
+       type = "radio"
+       data-constraints = '@Checked' /> Three
+```
+*Note:* Strictly speaking, it is not necessary to bind @@Checked@ to each radio-button in a radio-button group; you can just bind it to one. If validation fails, you will get back one constraint-violation and the @failingElements@ attribute of that constraint violation will contain all radio-button elements of the radio-button group.
 
 h3. Usage with optional parameters:
 
