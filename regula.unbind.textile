@@ -85,4 +85,4 @@ regula.unbind({
 ```
 
 h3=. "Next: regula._custom_":http://github.com/vivin/regula/wiki/regula.custom
-"Previous: API":http://github.com/vivin/regula/wiki/api
+"Previous: regula._bind_":http://github.com/vivin/regula/wiki/regula.bind
