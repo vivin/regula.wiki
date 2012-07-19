@@ -1,6 +1,6 @@
 h2. Overview
 
-@regula.Group@ is similar to an enum, and provides a convenient way to refer to constraints without using "magic" strings. Javascript does not have true enums, so technically @Group@ is simply a map. *Although the individual types in the map resolve to integer values, _do not_ rely on the actual integer value. It is safer to use the enum itself*.
+@regula.Group@ is similar to an enum, and provides a convenient way to refer to constraints without using "magic" strings. Javascript does not have true enums, so technically @Group@ is simply a map. *Although the individual types in the map resolve to integer values, _do not_ rely on the actual integer value. It is safer to use the enum*.
 
 h2. Available types:
 * *Group*
