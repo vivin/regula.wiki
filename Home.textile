@@ -6,7 +6,7 @@ h2. Overview
 
 Regula is an annotation-based form-validation framework that aims to make form-validation flexible, easier, and more robust. Regula is also built to be easily extensible. Regula takes its inspiration from "Hibernate Bean Validation":http://www.hibernate.org/ annotations and uses HTML5 custom-attributes to accomplish validation. Validation in Regula centers around *constraints*. A constraint defines a set of rules that the value of an input element, or the input elements of a form, must abide by.
 
-Before talking about the constraints themselves, it will be helpful to see them in action. Using Regula is very simple. You can create your form as your normally would, but this time you add constraints on fields that require them:
+Before talking about the constraints themselves, it will be helpful to see them in action. Using Regula is very simple. You can create your form as you normally would, but this time you add constraints on fields that require them:
 
 ```html
 <input id = "myInput"
