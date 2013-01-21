@@ -19,7 +19,7 @@ This snippet of code defines a text-box that cannot be empty and that can only c
 
 ```javascript
 jQuery(document).ready(function() {
-    // must call regula.bid() first. The best place would be in an
+    // must call regula.bind() first. The best place would be in an
     // onload handler. This function looks for elements with an
     // attribute called "data-constraints" and binds the
     // appropriate constraints to the elements
