@@ -35,7 +35,7 @@ h3. Usage with optional parameters:
        type = "text"
        data-constraints = '@Required(label="The fantastic textbox", 
                                     message="{label} needs to be checked", 
-                                    groups=[FirstGroup, SecondGroup, ThirdGroup]' />
+                                    groups=[FirstGroup, SecondGroup, ThirdGroup])' />
 ```
 
 h3=. "Next: @Checked":http://github.com/vivin/regula/wiki/@Checked
