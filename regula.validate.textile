@@ -35,6 +35,8 @@ table{border:1px solid #bebebe}.
 |=._provided_|=._provided_|=._not provided_|For each group in the array of groups specified validates the specified element.|
 {background:#efefef}.|=._provided_|=._provided_|=._provided_|For each group in the arrays of group specified, validates the specified element-constraint combination.|
 
+**Note**: @validate@ will throw an error if it is trying to validate an invalid combination of group, element id or constraint. For example, if the supplied parameters result in a situation where an element is not bound to a supplied constraint, or a situation where an element and constraint is not part of a supplied group, @validate@ will throw an error. This is done to prevent false positives which could be misconstrued as a successful validation.
+
 h2. Return Values
 
 @validate@ returns an array of @ConstraintViolation@ object-literals. Each @ConstraintViolation@ object has the following properties:
