@@ -1,3 +1,5 @@
+h1. THIS DOCUMENTATION IS OUTDATED
+
 h1. Regula: Javascript Form Validator
 
 h3. Notice: Regula now includes an optional "jQuery plugin":http://github.com/vivin/regula/wiki/jQuery.regula
